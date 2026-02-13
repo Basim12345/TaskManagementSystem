@@ -1,0 +1,672 @@
+2026-02-10 22:57:31.202 +05:00 [INF] Starting Task Management API with SignalR
+2026-02-10 22:57:31.672 +05:00 [INF] User profile is available. Using 'C:\Users\syedb\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-10 22:57:33.818 +05:00 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-02-10 22:57:33.856 +05:00 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-02-10 22:57:33.862 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-02-10 22:57:33.867 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-02-10 22:57:33.885 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-02-10 22:57:33.904 +05:00 [INF] No migrations were applied. The database is already up to date.
+2026-02-10 22:57:34.136 +05:00 [INF] Executed DbCommand (14ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-02-10 22:57:34.184 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-02-10 22:57:34.201 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-10 22:57:34.248 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-10 22:57:34.253 +05:00 [INF] Database initialized successfully
+2026-02-10 22:57:34.259 +05:00 [INF] Application started successfully
+2026-02-10 22:57:34.383 +05:00 [INF] Now listening on: http://localhost:5000
+2026-02-10 22:57:34.387 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-10 22:57:34.389 +05:00 [INF] Hosting environment: Development
+2026-02-10 22:57:34.391 +05:00 [INF] Content root path: C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API
+2026-02-10 22:58:18.777 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-02-10 22:58:18.859 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:18.867 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 38.8943 ms
+2026-02-10 22:58:18.883 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 108.6651ms
+2026-02-10 22:58:18.903 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-02-10 22:58:18.919 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:19.055 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '07/02/2026 11:00:54 am', Current time (UTC): '10/02/2026 5:58:19 pm'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-02-10 22:58:19.085 +05:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '07/02/2026 11:00:54 am', Current time (UTC): '10/02/2026 5:58:19 pm'.
+2026-02-10 22:58:19.094 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-02-10 22:58:19.123 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-02-10 22:58:19.214 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-02-10 22:58:19.427 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-10 22:58:19.454 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-02-10 22:58:19.458 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-02-10 22:58:19.470 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-02-10 22:58:19.514 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 378.5983ms
+2026-02-10 22:58:19.519 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-02-10 22:58:19.526 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 609.8782 ms
+2026-02-10 22:58:19.540 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 637.021ms
+2026-02-10 22:58:19.567 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-02-10 22:58:19.572 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-02-10 22:58:19.582 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:19.593 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:19.594 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 12.8028 ms
+2026-02-10 22:58:19.596 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 3.1398 ms
+2026-02-10 22:58:19.601 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 33.6631ms
+2026-02-10 22:58:19.608 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 36.2918ms
+2026-02-10 22:58:19.617 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-02-10 22:58:19.636 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:19.654 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API)'
+2026-02-10 22:58:19.661 +05:00 [INF] Route matched with {action = "GetStatistics", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatistics() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:58:19.832 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 2
+2026-02-10 22:58:19.845 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 1
+2026-02-10 22:58:19.857 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 0
+2026-02-10 22:58:19.872 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+2026-02-10 22:58:19.885 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.TaskStatisticsDto'.
+2026-02-10 22:58:19.903 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API) in 237.8576ms
+2026-02-10 22:58:19.905 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-02-10 22:58:19.910 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API)'
+2026-02-10 22:58:19.923 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:19.926 +05:00 [INF] HTTP GET /api/tasks/statistics responded 200 in 297.1708 ms
+2026-02-10 22:58:19.934 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 200 null application/json; charset=utf-8 317.5616ms
+2026-02-10 22:58:19.937 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API)'
+2026-02-10 22:58:19.951 +05:00 [INF] Route matched with {action = "GetStatistics", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatistics() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:58:19.959 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 2
+2026-02-10 22:58:19.965 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 1
+2026-02-10 22:58:19.973 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 0
+2026-02-10 22:58:19.978 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+2026-02-10 22:58:19.983 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.TaskStatisticsDto'.
+2026-02-10 22:58:19.987 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API) in 29.8391ms
+2026-02-10 22:58:19.989 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API)'
+2026-02-10 22:58:19.991 +05:00 [INF] HTTP GET /api/tasks/statistics responded 200 in 69.1728 ms
+2026-02-10 22:58:19.995 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 200 null application/json; charset=utf-8 89.6924ms
+2026-02-10 22:58:25.527 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/user/profile - null null
+2026-02-10 22:58:25.530 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/user/profile - null null
+2026-02-10 22:58:25.537 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:25.543 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:25.543 +05:00 [INF] HTTP OPTIONS /api/user/profile responded 204 in 6.7439 ms
+2026-02-10 22:58:25.545 +05:00 [INF] HTTP OPTIONS /api/user/profile responded 204 in 2.4352 ms
+2026-02-10 22:58:25.549 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/user/profile - 204 null null 21.1049ms
+2026-02-10 22:58:25.554 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/user/profile - 204 null null 23.8313ms
+2026-02-10 22:58:25.560 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/user/profile - null null
+2026-02-10 22:58:25.571 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:25.576 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.UserController.GetProfile (TaskManagement.API)'
+2026-02-10 22:58:25.583 +05:00 [INF] Route matched with {action = "GetProfile", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProfile() on controller TaskManagement.API.Controllers.UserController (TaskManagement.API).
+2026-02-10 22:58:25.618 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2026-02-10 22:58:25.628 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-10 22:58:25.637 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.IList`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-10 22:58:25.645 +05:00 [INF] Executed action TaskManagement.API.Controllers.UserController.GetProfile (TaskManagement.API) in 56.399ms
+2026-02-10 22:58:25.646 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/user/profile - null null
+2026-02-10 22:58:25.648 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.UserController.GetProfile (TaskManagement.API)'
+2026-02-10 22:58:25.655 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:25.656 +05:00 [INF] HTTP GET /api/user/profile responded 200 in 85.2041 ms
+2026-02-10 22:58:25.659 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.UserController.GetProfile (TaskManagement.API)'
+2026-02-10 22:58:25.662 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/user/profile - 200 null application/json; charset=utf-8 101.7971ms
+2026-02-10 22:58:25.665 +05:00 [INF] Route matched with {action = "GetProfile", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProfile() on controller TaskManagement.API.Controllers.UserController (TaskManagement.API).
+2026-02-10 22:58:25.687 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2026-02-10 22:58:25.694 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-02-10 22:58:25.700 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.IList`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-10 22:58:25.704 +05:00 [INF] Executed action TaskManagement.API.Controllers.UserController.GetProfile (TaskManagement.API) in 28.4047ms
+2026-02-10 22:58:25.708 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.UserController.GetProfile (TaskManagement.API)'
+2026-02-10 22:58:25.711 +05:00 [INF] HTTP GET /api/user/profile responded 200 in 56.1038 ms
+2026-02-10 22:58:25.716 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/user/profile - 200 null application/json; charset=utf-8 70.4287ms
+2026-02-10 22:58:31.786 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-02-10 22:58:31.792 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:31.795 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 2.7373 ms
+2026-02-10 22:58:31.797 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-02-10 22:58:31.801 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 14.3756ms
+2026-02-10 22:58:31.806 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:31.814 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-02-10 22:58:31.816 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 10.9099 ms
+2026-02-10 22:58:31.822 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:31.826 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 29.0858ms
+2026-02-10 22:58:31.828 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API)'
+2026-02-10 22:58:31.836 +05:00 [INF] Route matched with {action = "GetStatistics", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatistics() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:58:31.843 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 2
+2026-02-10 22:58:31.848 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 1
+2026-02-10 22:58:31.854 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 0
+2026-02-10 22:58:31.860 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+2026-02-10 22:58:31.866 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.TaskStatisticsDto'.
+2026-02-10 22:58:31.870 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API) in 30.5754ms
+2026-02-10 22:58:31.871 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-02-10 22:58:31.873 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API)'
+2026-02-10 22:58:31.878 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:31.880 +05:00 [INF] HTTP GET /api/tasks/statistics responded 200 in 58.2180 ms
+2026-02-10 22:58:31.883 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API)'
+2026-02-10 22:58:31.886 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 200 null application/json; charset=utf-8 72.0615ms
+2026-02-10 22:58:31.889 +05:00 [INF] Route matched with {action = "GetStatistics", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatistics() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:58:31.902 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 2
+2026-02-10 22:58:31.908 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 1
+2026-02-10 22:58:31.912 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[Status] = 0
+2026-02-10 22:58:31.918 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+2026-02-10 22:58:31.922 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.TaskStatisticsDto'.
+2026-02-10 22:58:31.925 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API) in 25.146ms
+2026-02-10 22:58:31.927 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetStatistics (TaskManagement.API)'
+2026-02-10 22:58:31.929 +05:00 [INF] HTTP GET /api/tasks/statistics responded 200 in 50.8942 ms
+2026-02-10 22:58:31.933 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 200 null application/json; charset=utf-8 62.2813ms
+2026-02-10 22:58:33.013 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/user/all - null null
+2026-02-10 22:58:33.016 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/user/all - null null
+2026-02-10 22:58:33.020 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:33.026 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:33.030 +05:00 [INF] HTTP OPTIONS /api/user/all responded 204 in 9.8917 ms
+2026-02-10 22:58:33.032 +05:00 [INF] HTTP OPTIONS /api/user/all responded 204 in 5.9806 ms
+2026-02-10 22:58:33.037 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/user/all - 204 null null 23.3103ms
+2026-02-10 22:58:33.040 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/user/all - 204 null null 24.6339ms
+2026-02-10 22:58:33.046 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/user/all - null null
+2026-02-10 22:58:33.057 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:33.060 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.UserController.GetAllUsers (TaskManagement.API)'
+2026-02-10 22:58:33.067 +05:00 [INF] Route matched with {action = "GetAllUsers", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllUsers() on controller TaskManagement.API.Controllers.UserController (TaskManagement.API).
+2026-02-10 22:58:33.086 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id] AS [id], [a].[Email] AS [email], [a].[FirstName] AS [firstName], [a].[LastName] AS [lastName], [a].[FirstName] + N' ' + [a].[LastName] AS [fullName]
+FROM [AspNetUsers] AS [a]
+2026-02-10 22:58:33.092 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType5`5[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:58:33.100 +05:00 [INF] Executed action TaskManagement.API.Controllers.UserController.GetAllUsers (TaskManagement.API) in 28.5174ms
+2026-02-10 22:58:33.101 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/user/all - null null
+2026-02-10 22:58:33.104 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.UserController.GetAllUsers (TaskManagement.API)'
+2026-02-10 22:58:33.108 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:58:33.110 +05:00 [INF] HTTP GET /api/user/all responded 200 in 52.9322 ms
+2026-02-10 22:58:33.112 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.UserController.GetAllUsers (TaskManagement.API)'
+2026-02-10 22:58:33.116 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/user/all - 200 null application/json; charset=utf-8 69.5423ms
+2026-02-10 22:58:33.118 +05:00 [INF] Route matched with {action = "GetAllUsers", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllUsers() on controller TaskManagement.API.Controllers.UserController (TaskManagement.API).
+2026-02-10 22:58:33.130 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id] AS [id], [a].[Email] AS [email], [a].[FirstName] AS [firstName], [a].[LastName] AS [lastName], [a].[FirstName] + N' ' + [a].[LastName] AS [fullName]
+FROM [AspNetUsers] AS [a]
+2026-02-10 22:58:33.134 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType5`5[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:58:33.137 +05:00 [INF] Executed action TaskManagement.API.Controllers.UserController.GetAllUsers (TaskManagement.API) in 9.2538ms
+2026-02-10 22:58:33.140 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.UserController.GetAllUsers (TaskManagement.API)'
+2026-02-10 22:58:33.141 +05:00 [INF] HTTP GET /api/user/all responded 200 in 33.5412 ms
+2026-02-10 22:58:33.145 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/user/all - 200 null application/json; charset=utf-8 43.3455ms
+2026-02-10 22:59:02.642 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:02.654 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:02.657 +05:00 [INF] HTTP OPTIONS /api/tasks responded 204 in 3.2923 ms
+2026-02-10 22:59:02.666 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - 204 null null 23.8395ms
+2026-02-10 22:59:02.675 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/tasks - application/json 180
+2026-02-10 22:59:02.684 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:02.686 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.CreateTask (TaskManagement.API)'
+2026-02-10 22:59:02.694 +05:00 [INF] Route matched with {action = "CreateTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateTask(TaskManagement.API.Models.DTOs.CreateTaskDto) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:02.916 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 100), @p2='?' (DbType = DateTime2), @p3='?' (Size = 2000), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Int32), @p6='?' (DbType = Int32), @p7='?' (Size = 200), @p8='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Tasks] ([AssignedToUserId], [Category], [CreatedAt], [Description], [DueDate], [Priority], [Status], [Title], [UpdatedAt])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+2026-02-10 22:59:03.004 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__task_Id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+WHERE [t].[Id] = @__task_Id_0
+2026-02-10 22:59:03.030 +05:00 [INF] Task created and broadcasted: 4
+2026-02-10 22:59:03.035 +05:00 [INF] Executing CreatedAtActionResult, writing value of type 'TaskManagement.API.Models.DTOs.TaskDto'.
+2026-02-10 22:59:03.082 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.CreateTask (TaskManagement.API) in 383.3116ms
+2026-02-10 22:59:03.088 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.CreateTask (TaskManagement.API)'
+2026-02-10 22:59:03.091 +05:00 [INF] HTTP POST /api/tasks responded 201 in 407.6936 ms
+2026-02-10 22:59:03.097 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/tasks - 201 null application/json; charset=utf-8 422.358ms
+2026-02-10 22:59:03.134 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:03.140 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:03.144 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:03.145 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:03.147 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:03.148 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 4.4673 ms
+2026-02-10 22:59:03.152 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:03.154 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:03.156 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 21.798ms
+2026-02-10 22:59:03.158 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 5.5568 ms
+2026-02-10 22:59:03.159 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:03.167 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:03.169 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 23.7739ms
+2026-02-10 22:59:03.172 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:03.173 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:03.185 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:03.192 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:03.192 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:03.201 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:03.201 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:03.204 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 31.4713 ms
+2026-02-10 22:59:03.206 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 21.1432 ms
+2026-02-10 22:59:03.208 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:03.209 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 50.0562ms
+2026-02-10 22:59:03.214 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 42.1471ms
+2026-02-10 22:59:03.219 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/taskHub?id=xVJeJbn3MRZW7BvQUBCctA&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - null null
+2026-02-10 22:59:03.223 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:03.234 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:03.237 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 60.8428ms
+2026-02-10 22:59:03.238 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:03.239 +05:00 [INF] Executing endpoint '/taskHub'
+2026-02-10 22:59:03.241 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:03.245 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:03.248 +05:00 [INF] HTTP GET /api/tasks responded 200 in 100.6616 ms
+2026-02-10 22:59:03.250 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:03.253 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 113.0392ms
+2026-02-10 22:59:03.254 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:03.271 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:03.276 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:03.281 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 11.9069ms
+2026-02-10 22:59:03.284 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:03.286 +05:00 [INF] HTTP GET /api/tasks responded 200 in 41.8894 ms
+2026-02-10 22:59:03.290 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 52.8076ms
+2026-02-10 22:59:03.306 +05:00 [INF] Client connected: fbVqPFUuBXNu5Eat2RF88g
+2026-02-10 22:59:09.601 +05:00 [INF] Client disconnected: fbVqPFUuBXNu5Eat2RF88g
+2026-02-10 22:59:09.608 +05:00 [INF] Executed endpoint '/taskHub'
+2026-02-10 22:59:09.615 +05:00 [INF] HTTP GET /taskHub responded 101 in 6381.7328 ms
+2026-02-10 22:59:09.621 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/taskHub?id=xVJeJbn3MRZW7BvQUBCctA&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - 101 null null 6401.8619ms
+2026-02-10 22:59:09.631 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:09.634 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:09.638 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:09.642 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:09.645 +05:00 [INF] HTTP OPTIONS /api/tasks/undefined responded 204 in 7.1246 ms
+2026-02-10 22:59:09.646 +05:00 [INF] HTTP OPTIONS /api/tasks/undefined responded 204 in 4.5902 ms
+2026-02-10 22:59:09.650 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - 204 null null 19.1286ms
+2026-02-10 22:59:09.652 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - 204 null null 18.738ms
+2026-02-10 22:59:09.656 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:09.666 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:09.669 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:09.679 +05:00 [INF] Route matched with {action = "GetTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTask(Int32) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:09.688 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-02-10 22:59:09.708 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API) in 25.2342ms
+2026-02-10 22:59:09.710 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:09.711 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:09.716 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:09.717 +05:00 [INF] HTTP GET /api/tasks/undefined responded 400 in 50.5955 ms
+2026-02-10 22:59:09.719 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:09.722 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - 400 null application/problem+json; charset=utf-8 66.1795ms
+2026-02-10 22:59:09.725 +05:00 [INF] Route matched with {action = "GetTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTask(Int32) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:09.736 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-02-10 22:59:09.738 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API) in 3.5768ms
+2026-02-10 22:59:09.742 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:09.745 +05:00 [INF] HTTP GET /api/tasks/undefined responded 400 in 29.6205 ms
+2026-02-10 22:59:09.749 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - 400 null application/problem+json; charset=utf-8 39.6142ms
+2026-02-10 22:59:13.785 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:13.789 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:13.792 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.797 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.798 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 5.9444 ms
+2026-02-10 22:59:13.799 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:13.800 +05:00 [INF] HTTP OPTIONS /api/tasks responded 204 in 3.3320 ms
+2026-02-10 22:59:13.800 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:13.804 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 19.5452ms
+2026-02-10 22:59:13.809 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.814 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:13.815 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - 204 null null 25.6778ms
+2026-02-10 22:59:13.819 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.825 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 15.9572 ms
+2026-02-10 22:59:13.830 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.835 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:13.836 +05:00 [INF] HTTP OPTIONS /api/tasks responded 204 in 17.6037 ms
+2026-02-10 22:59:13.840 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 40.7457ms
+2026-02-10 22:59:13.843 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:13.843 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:13.847 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.850 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - 204 null null 49.899ms
+2026-02-10 22:59:13.858 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:13.863 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.865 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:13.873 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 42.8673 ms
+2026-02-10 22:59:13.876 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:13.878 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:13.882 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 67.9664ms
+2026-02-10 22:59:13.885 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:13.891 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:13.896 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 32.6137 ms
+2026-02-10 22:59:13.901 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:13.902 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 59.622ms
+2026-02-10 22:59:13.906 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 17.6982ms
+2026-02-10 22:59:13.906 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/taskHub?id=_ZkfrC-yI2A4bcKYzSj2SQ&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - null null
+2026-02-10 22:59:13.906 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:13.913 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:13.918 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.922 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:13.924 +05:00 [INF] HTTP GET /api/tasks responded 200 in 77.2514 ms
+2026-02-10 22:59:13.927 +05:00 [INF] Executing endpoint '/taskHub'
+2026-02-10 22:59:13.929 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:13.931 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 96.1523ms
+2026-02-10 22:59:13.936 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:13.944 +05:00 [INF] Client connected: IYg-d_mQSG65q1PoRPex-A
+2026-02-10 22:59:13.952 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:13.956 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:13.960 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 12.0861ms
+2026-02-10 22:59:13.963 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:13.966 +05:00 [INF] HTTP GET /api/tasks responded 200 in 43.7044 ms
+2026-02-10 22:59:13.970 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 63.5257ms
+2026-02-10 22:59:14.910 +05:00 [INF] Client disconnected: IYg-d_mQSG65q1PoRPex-A
+2026-02-10 22:59:14.916 +05:00 [INF] Executed endpoint '/taskHub'
+2026-02-10 22:59:14.921 +05:00 [INF] HTTP GET /taskHub responded 101 in 1003.1630 ms
+2026-02-10 22:59:14.932 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/taskHub?id=_ZkfrC-yI2A4bcKYzSj2SQ&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - 101 null null 1025.3417ms
+2026-02-10 22:59:14.955 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:14.957 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:14.963 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:14.969 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:14.971 +05:00 [INF] HTTP OPTIONS /api/tasks/undefined responded 204 in 8.0065 ms
+2026-02-10 22:59:14.972 +05:00 [INF] HTTP OPTIONS /api/tasks/undefined responded 204 in 3.0059 ms
+2026-02-10 22:59:14.975 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - 204 null null 20.3726ms
+2026-02-10 22:59:14.980 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - 204 null null 22.4581ms
+2026-02-10 22:59:14.985 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:14.995 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:14.998 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:15.000 +05:00 [INF] Route matched with {action = "GetTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTask(Int32) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:15.005 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-02-10 22:59:15.008 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API) in 3.9598ms
+2026-02-10 22:59:15.010 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:15.012 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:15.017 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:15.018 +05:00 [INF] HTTP GET /api/tasks/undefined responded 400 in 23.2235 ms
+2026-02-10 22:59:15.021 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:15.024 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - 400 null application/problem+json; charset=utf-8 38.7603ms
+2026-02-10 22:59:15.028 +05:00 [INF] Route matched with {action = "GetTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTask(Int32) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:15.039 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-02-10 22:59:15.041 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API) in 3.5832ms
+2026-02-10 22:59:15.046 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:15.049 +05:00 [INF] HTTP GET /api/tasks/undefined responded 400 in 32.3469 ms
+2026-02-10 22:59:15.053 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - 400 null application/problem+json; charset=utf-8 42.7896ms
+2026-02-10 22:59:17.355 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:17.357 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:17.357 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:17.364 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:17.368 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:17.372 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:17.373 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 9.2847 ms
+2026-02-10 22:59:17.377 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:17.379 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 6.6562 ms
+2026-02-10 22:59:17.382 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 27.0253ms
+2026-02-10 22:59:17.384 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:17.385 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:17.387 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 30.4351ms
+2026-02-10 22:59:17.390 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:17.401 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:17.403 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:17.416 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:17.423 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:17.424 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:17.426 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:17.430 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 31.6676ms
+2026-02-10 22:59:17.431 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:17.434 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:17.435 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:17.438 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:17.444 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:17.447 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 43.1927 ms
+2026-02-10 22:59:17.448 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 31.9132 ms
+2026-02-10 22:59:17.450 +05:00 [INF] HTTP GET /api/tasks responded 200 in 81.3737 ms
+2026-02-10 22:59:17.451 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:17.454 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 69.1764ms
+2026-02-10 22:59:17.457 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 67.5059ms
+2026-02-10 22:59:17.462 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/taskHub?id=TYka02FuxtXCDqbVOeh-ZA&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - null null
+2026-02-10 22:59:17.463 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 106.3829ms
+2026-02-10 22:59:17.466 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:17.484 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:17.497 +05:00 [INF] Executing endpoint '/taskHub'
+2026-02-10 22:59:17.498 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:17.502 +05:00 [INF] Client connected: XVRLOGDXQPZ9HY8Rz6Bapw
+2026-02-10 22:59:17.505 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:17.508 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 15.7519ms
+2026-02-10 22:59:17.512 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:17.515 +05:00 [INF] HTTP GET /api/tasks responded 200 in 70.4696 ms
+2026-02-10 22:59:17.518 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 86.6022ms
+2026-02-10 22:59:18.781 +05:00 [INF] Client disconnected: XVRLOGDXQPZ9HY8Rz6Bapw
+2026-02-10 22:59:18.802 +05:00 [INF] Executed endpoint '/taskHub'
+2026-02-10 22:59:18.809 +05:00 [INF] HTTP GET /taskHub responded 101 in 1324.7568 ms
+2026-02-10 22:59:18.809 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:18.815 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/taskHub?id=TYka02FuxtXCDqbVOeh-ZA&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - 101 null null 1353.7357ms
+2026-02-10 22:59:18.820 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:18.830 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:18.832 +05:00 [INF] Route matched with {action = "GetTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTask(Int32) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:18.836 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-02-10 22:59:18.839 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API) in 3.9427ms
+2026-02-10 22:59:18.841 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:18.844 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:18.849 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:18.850 +05:00 [INF] HTTP GET /api/tasks/undefined responded 400 in 30.7980 ms
+2026-02-10 22:59:18.853 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:18.856 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - 400 null application/problem+json; charset=utf-8 47.2198ms
+2026-02-10 22:59:18.860 +05:00 [INF] Route matched with {action = "GetTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTask(Int32) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:18.872 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-02-10 22:59:18.875 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API) in 4.2161ms
+2026-02-10 22:59:18.879 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:18.881 +05:00 [INF] HTTP GET /api/tasks/undefined responded 400 in 32.8227 ms
+2026-02-10 22:59:18.885 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - 400 null application/problem+json; charset=utf-8 44.5231ms
+2026-02-10 22:59:21.294 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:21.295 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:21.297 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:21.297 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:21.301 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.305 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.311 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.315 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.316 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 15.4184 ms
+2026-02-10 22:59:21.318 +05:00 [INF] HTTP OPTIONS /api/tasks responded 204 in 12.5947 ms
+2026-02-10 22:59:21.319 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 8.8203 ms
+2026-02-10 22:59:21.320 +05:00 [INF] HTTP OPTIONS /api/tasks responded 204 in 5.3408 ms
+2026-02-10 22:59:21.323 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 28.8866ms
+2026-02-10 22:59:21.327 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:21.328 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - 204 null null 33.2529ms
+2026-02-10 22:59:21.332 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 35.5279ms
+2026-02-10 22:59:21.335 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:21.335 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks - 204 null null 38.4288ms
+2026-02-10 22:59:21.346 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.350 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:21.360 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.369 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:21.374 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.377 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:21.380 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:21.381 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:21.383 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:21.385 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 39.3261 ms
+2026-02-10 22:59:21.387 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:21.388 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 28.6458 ms
+2026-02-10 22:59:21.391 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 64.9007ms
+2026-02-10 22:59:21.402 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:21.400 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 65.5932ms
+2026-02-10 22:59:21.404 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/taskHub?id=-wFsoaV0w-i2a9Lminn-Tg&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - null null
+2026-02-10 22:59:21.413 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:21.419 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.422 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 24.1435ms
+2026-02-10 22:59:21.423 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:21.424 +05:00 [INF] Executing endpoint '/taskHub'
+2026-02-10 22:59:21.428 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:21.432 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:21.437 +05:00 [INF] HTTP GET /api/tasks responded 200 in 63.4037 ms
+2026-02-10 22:59:21.437 +05:00 [INF] Client connected: rD0ZWHhef_cCYVt6rrHCCA
+2026-02-10 22:59:21.440 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:21.443 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 92.4576ms
+2026-02-10 22:59:21.448 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:21.462 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:21.467 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:21.470 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 10.218ms
+2026-02-10 22:59:21.473 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:21.476 +05:00 [INF] HTTP GET /api/tasks responded 200 in 44.2517 ms
+2026-02-10 22:59:21.483 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 60.9283ms
+2026-02-10 22:59:22.597 +05:00 [INF] Client disconnected: rD0ZWHhef_cCYVt6rrHCCA
+2026-02-10 22:59:22.602 +05:00 [INF] Executed endpoint '/taskHub'
+2026-02-10 22:59:22.607 +05:00 [INF] HTTP GET /taskHub responded 101 in 1188.2106 ms
+2026-02-10 22:59:22.617 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/taskHub?id=-wFsoaV0w-i2a9Lminn-Tg&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - 101 null null 1213.672ms
+2026-02-10 22:59:22.629 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:22.633 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:22.635 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:22.643 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:22.644 +05:00 [INF] HTTP OPTIONS /api/tasks/undefined responded 204 in 8.8099 ms
+2026-02-10 22:59:22.646 +05:00 [INF] HTTP OPTIONS /api/tasks/undefined responded 204 in 3.1889 ms
+2026-02-10 22:59:22.648 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - 204 null null 19.0405ms
+2026-02-10 22:59:22.652 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/undefined - 204 null null 19.1857ms
+2026-02-10 22:59:22.657 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:22.666 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:22.668 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:22.671 +05:00 [INF] Route matched with {action = "GetTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTask(Int32) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:22.675 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-02-10 22:59:22.679 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API) in 4.3301ms
+2026-02-10 22:59:22.680 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - null null
+2026-02-10 22:59:22.682 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:22.687 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:22.689 +05:00 [INF] HTTP GET /api/tasks/undefined responded 400 in 22.3512 ms
+2026-02-10 22:59:22.691 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:22.694 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - 400 null application/problem+json; charset=utf-8 37.0104ms
+2026-02-10 22:59:22.697 +05:00 [INF] Route matched with {action = "GetTask", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTask(Int32) on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:22.707 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-02-10 22:59:22.711 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API) in 4.7025ms
+2026-02-10 22:59:22.714 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTask (TaskManagement.API)'
+2026-02-10 22:59:22.716 +05:00 [INF] HTTP GET /api/tasks/undefined responded 400 in 29.2872 ms
+2026-02-10 22:59:22.719 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/undefined - 400 null application/problem+json; charset=utf-8 39.4434ms
+2026-02-10 22:59:25.035 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:25.036 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null null
+2026-02-10 22:59:25.036 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:25.046 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:25.051 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:25.056 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:25.058 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 11.6032 ms
+2026-02-10 22:59:25.062 +05:00 [INF] HTTP OPTIONS /taskHub/negotiate responded 204 in 11.1477 ms
+2026-02-10 22:59:25.064 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:25.068 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 33.3378ms
+2026-02-10 22:59:25.071 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:25.072 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 204 null null 35.7591ms
+2026-02-10 22:59:25.075 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - null 0
+2026-02-10 22:59:25.077 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:25.088 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:25.103 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:25.114 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:25.115 +05:00 [INF] Executing endpoint '/taskHub/negotiate'
+2026-02-10 22:59:25.117 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:25.118 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:25.121 +05:00 [INF] Executed endpoint '/taskHub/negotiate'
+2026-02-10 22:59:25.123 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 34.4155 ms
+2026-02-10 22:59:25.130 +05:00 [INF] HTTP POST /taskHub/negotiate responded 200 in 27.0390 ms
+2026-02-10 22:59:25.130 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:25.133 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 62.3201ms
+2026-02-10 22:59:25.136 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/taskHub/negotiate?negotiateVersion=1 - 200 null application/json 60.9487ms
+2026-02-10 22:59:25.139 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/taskHub?id=8KJN1CYN81Y3hM57vMDRiA&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - null null
+2026-02-10 22:59:25.139 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 28.266ms
+2026-02-10 22:59:25.141 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks - null null
+2026-02-10 22:59:25.154 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:25.156 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:25.161 +05:00 [INF] CORS policy execution successful.
+2026-02-10 22:59:25.164 +05:00 [INF] Executing endpoint '/taskHub'
+2026-02-10 22:59:25.165 +05:00 [INF] HTTP GET /api/tasks responded 200 in 109.4599 ms
+2026-02-10 22:59:25.167 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:25.171 +05:00 [INF] Client connected: 3xEt0sOuzDu6IhJMEsYgYQ
+2026-02-10 22:59:25.172 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 136.0268ms
+2026-02-10 22:59:25.176 +05:00 [INF] Route matched with {action = "GetTasks", controller = "Tasks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTasks() on controller TaskManagement.API.Controllers.TasksController (TaskManagement.API).
+2026-02-10 22:59:25.188 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[AssignedToUserId], [t].[Category], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[Priority], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToUserId] = [a].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2026-02-10 22:59:25.195 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[TaskManagement.API.Models.DTOs.TaskDto, TaskManagement.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-10 22:59:25.198 +05:00 [INF] Executed action TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API) in 11.6003ms
+2026-02-10 22:59:25.200 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.TasksController.GetTasks (TaskManagement.API)'
+2026-02-10 22:59:25.202 +05:00 [INF] HTTP GET /api/tasks responded 200 in 40.9926 ms
+2026-02-10 22:59:25.205 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks - 200 null application/json; charset=utf-8 64.6374ms
+2026-02-10 23:31:57.556 +05:00 [INF] Client disconnected: 3xEt0sOuzDu6IhJMEsYgYQ
+2026-02-10 23:31:57.572 +05:00 [INF] Executed endpoint '/taskHub'
+2026-02-10 23:31:57.581 +05:00 [INF] HTTP GET /taskHub responded 101 in 1952426.5883 ms
+2026-02-10 23:31:57.588 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/taskHub?id=8KJN1CYN81Y3hM57vMDRiA&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6Ijg5NTgwOGY1LThkODEtNGQwNC04YmNkLTM2ZTZkZjI1YzJkZCIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQHRhc2ttYW5hZ2VtZW50LmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJBZG1pbiBVc2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzA4MzI2OTksImlzcyI6IlRhc2tNYW5hZ2VtZW50QVBJIiwiYXVkIjoiVGFza01hbmFnZW1lbnRDbGllbnQifQ.kjrP4YoCzhkhVcpBd1bMMJoz_I0YX6Tr-42kpYOslCs - 101 null null 1952448.7912ms

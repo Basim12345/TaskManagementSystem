@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\public",
+    "\\src",
+    "\\src\\components",
+    "\\src\\components\\Auth",
+    "\\src\\components\\Dashboard",
+    "\\src\\components\\Layout",
+    "\\src\\components\\Tasks",
+    "\\src\\components\\User",
+    "\\src\\services"
+  ],
+  "SelectedNode": "\\src\\services\\api.js",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,19 @@
+# Backend
+TaskManagement.API/bin/
+TaskManagement.API/obj/
+TaskManagement.API/logs/
+TaskManagement.Tests/bin/
+TaskManagement.Tests/obj/
+*.user
+*.suo
+.vs/
+
+# Frontend
+taskmanagement-frontend/node_modules/
+taskmanagement-frontend/build/
+taskmanagement-frontend/.env
+
+# Database
+*.db
+*.mdf
+*.ldf

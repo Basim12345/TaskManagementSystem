@@ -1,0 +1,1485 @@
+2026-01-28 20:50:18.117 +05:00 [INF] Starting Task Management API with SignalR
+2026-01-28 20:50:18.659 +05:00 [INF] User profile is available. Using 'C:\Users\syedb\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-01-28 20:50:23.822 +05:00 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-28 20:50:23.861 +05:00 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-01-28 20:50:23.868 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-28 20:50:23.873 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-01-28 20:50:23.891 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-01-28 20:50:23.913 +05:00 [INF] No migrations were applied. The database is already up to date.
+2026-01-28 20:50:24.159 +05:00 [INF] Executed DbCommand (14ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-01-28 20:50:24.213 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2026-01-28 20:50:24.229 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 20:50:24.273 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 20:50:24.277 +05:00 [INF] Database initialized successfully
+2026-01-28 20:50:24.282 +05:00 [INF] Application started successfully
+2026-01-28 20:50:24.462 +05:00 [INF] Now listening on: http://localhost:5000
+2026-01-28 20:50:24.466 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-28 20:50:24.468 +05:00 [INF] Hosting environment: Development
+2026-01-28 20:50:24.471 +05:00 [INF] Content root path: C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API
+2026-01-28 23:50:56.785 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/register - null null
+2026-01-28 23:50:56.893 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:50:56.900 +05:00 [INF] HTTP OPTIONS /api/auth/register responded 204 in 23.6202 ms
+2026-01-28 23:50:56.920 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/register - 204 null null 141.0013ms
+2026-01-28 23:50:56.941 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/register - application/json 104
+2026-01-28 23:50:56.961 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:50:57.045 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:50:57.092 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:50:57.105 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Register (TaskManagement.API)'
+2026-01-28 23:50:57.150 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(TaskManagement.API.Models.DTOs.RegisterDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:50:58.374 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:50:58.503 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-01-28 23:50:58.734 +05:00 [INF] Executed DbCommand (8ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (Size = 256), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTimeOffset), @p10='?' (Size = 256), @p11='?' (Size = 256), @p12='?' (Size = 4000), @p13='?' (Size = 4000), @p14='?' (DbType = Boolean), @p15='?' (Size = 4000), @p16='?' (DbType = Boolean), @p17='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetUsers] ([Id], [AccessFailedCount], [ConcurrencyStamp], [CreatedAt], [Email], [EmailConfirmed], [FirstName], [LastName], [LockoutEnabled], [LockoutEnd], [NormalizedEmail], [NormalizedUserName], [PasswordHash], [PhoneNumber], [PhoneNumberConfirmed], [SecurityStamp], [TwoFactorEnabled], [UserName])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17);
+2026-01-28 23:50:58.786 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedRoleName_0
+2026-01-28 23:50:58.873 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (Size = 450), @__p_1='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[RoleId]
+FROM [AspNetUserRoles] AS [a]
+WHERE [a].[UserId] = @__p_0 AND [a].[RoleId] = @__p_1
+2026-01-28 23:50:58.890 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedRoleName_0
+2026-01-28 23:50:58.924 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-01-28 23:50:59.007 +05:00 [INF] Executed DbCommand (12ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 450), @p19='?' (Size = 450), @p2='?' (DbType = Int32), @p3='?' (Size = 4000), @p20='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (Size = 256), @p6='?' (DbType = Boolean), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Boolean), @p10='?' (DbType = DateTimeOffset), @p11='?' (Size = 256), @p12='?' (Size = 256), @p13='?' (Size = 4000), @p14='?' (Size = 4000), @p15='?' (DbType = Boolean), @p16='?' (Size = 4000), @p17='?' (DbType = Boolean), @p18='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [AspNetUserRoles] ([RoleId], [UserId])
+VALUES (@p0, @p1);
+UPDATE [AspNetUsers] SET [AccessFailedCount] = @p2, [ConcurrencyStamp] = @p3, [CreatedAt] = @p4, [Email] = @p5, [EmailConfirmed] = @p6, [FirstName] = @p7, [LastName] = @p8, [LockoutEnabled] = @p9, [LockoutEnd] = @p10, [NormalizedEmail] = @p11, [NormalizedUserName] = @p12, [PasswordHash] = @p13, [PhoneNumber] = @p14, [PhoneNumberConfirmed] = @p15, [SecurityStamp] = @p16, [TwoFactorEnabled] = @p17, [UserName] = @p18
+OUTPUT 1
+WHERE [Id] = @p19 AND [ConcurrencyStamp] = @p20;
+2026-01-28 23:50:59.044 +05:00 [INF] User registered successfully: syedbasimali125@gmail.com
+2026-01-28 23:50:59.054 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:50:59.320 +05:00 [INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:50:59.373 +05:00 [INF] User logged in successfully: syedbasimali125@gmail.com
+2026-01-28 23:50:59.379 +05:00 [INF] New user registered: syedbasimali125@gmail.com
+2026-01-28 23:50:59.392 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:50:59.460 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Register (TaskManagement.API) in 2293.288ms
+2026-01-28 23:50:59.468 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Register (TaskManagement.API)'
+2026-01-28 23:50:59.477 +05:00 [INF] HTTP POST /api/auth/register responded 200 in 2517.7854 ms
+2026-01-28 23:50:59.497 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/register - 200 null application/json; charset=utf-8 2555.8806ms
+2026-01-28 23:50:59.555 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:50:59.557 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:50:59.565 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:50:59.574 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 10.6767 ms
+2026-01-28 23:50:59.574 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:50:59.578 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 22.6567ms
+2026-01-28 23:50:59.582 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 7.4049 ms
+2026-01-28 23:50:59.590 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:50:59.594 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 37.1513ms
+2026-01-28 23:50:59.618 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:50:59.624 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:50:59.633 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:50:59.648 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:50:59.660 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:50:59.664 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 59.8727 ms
+2026-01-28 23:50:59.672 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 81.9444ms
+2026-01-28 23:50:59.687 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:50:59.695 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:50:59.701 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:50:59.710 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:50:59.714 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:50:59.720 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:50:59.726 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 31.5323 ms
+2026-01-28 23:50:59.734 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 46.7431ms
+2026-01-28 23:51:24.392 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:51:24.409 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:24.416 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 6.7747 ms
+2026-01-28 23:51:24.425 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 33.246ms
+2026-01-28 23:51:24.444 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 67
+2026-01-28 23:51:24.457 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:24.462 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:51:24.477 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:51:24.634 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:51:24.869 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:51:24.880 +05:00 [INF] User logged in successfully: syedbasimali125@gmail.com
+2026-01-28 23:51:24.885 +05:00 [INF] User logged in: syedbasimali125@gmail.com
+2026-01-28 23:51:24.890 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:51:24.899 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 413.7596ms
+2026-01-28 23:51:24.907 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:51:24.914 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 457.0941 ms
+2026-01-28 23:51:24.925 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 481.1851ms
+2026-01-28 23:51:25.016 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:51:25.029 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:51:25.034 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:25.068 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:25.071 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 36.8619 ms
+2026-01-28 23:51:25.082 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 15.6235 ms
+2026-01-28 23:51:25.096 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 79.1061ms
+2026-01-28 23:51:25.102 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 72.6835ms
+2026-01-28 23:51:25.121 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:51:25.150 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:25.154 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:51:25.166 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:51:25.175 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:51:25.183 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:51:25.187 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 36.8096 ms
+2026-01-28 23:51:25.197 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 76.0825ms
+2026-01-28 23:51:25.221 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:51:25.234 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:25.238 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:51:25.249 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:51:25.260 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:51:25.266 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:51:25.270 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 35.9740 ms
+2026-01-28 23:51:25.279 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 58.1735ms
+2026-01-28 23:51:51.207 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:51:51.221 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:51.228 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 6.9118 ms
+2026-01-28 23:51:51.237 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 29.2835ms
+2026-01-28 23:51:51.257 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 67
+2026-01-28 23:51:51.270 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:51.276 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:51:51.281 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:51:51.315 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:51:51.503 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:51:51.513 +05:00 [INF] User logged in successfully: syedbasimali125@gmail.com
+2026-01-28 23:51:51.518 +05:00 [INF] User logged in: syedbasimali125@gmail.com
+2026-01-28 23:51:51.523 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:51:51.529 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 237.5066ms
+2026-01-28 23:51:51.536 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:51:51.540 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 270.7001 ms
+2026-01-28 23:51:51.548 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 290.8732ms
+2026-01-28 23:51:51.596 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:51:51.603 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:51.606 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 2.7045 ms
+2026-01-28 23:51:51.609 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:51:51.612 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 16.1576ms
+2026-01-28 23:51:51.619 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:51.629 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:51:51.631 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 12.5838 ms
+2026-01-28 23:51:51.638 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:51.645 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 35.6451ms
+2026-01-28 23:51:51.648 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:51:51.664 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:51:51.669 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:51:51.675 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:51:51.680 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 42.0151 ms
+2026-01-28 23:51:51.690 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 60.9212ms
+2026-01-28 23:51:51.707 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:51:51.716 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:51:51.718 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:51:51.726 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:51:51.728 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:51:51.730 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:51:51.733 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 17.1496 ms
+2026-01-28 23:51:51.738 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 30.3183ms
+2026-01-28 23:52:19.349 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:52:19.364 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:19.370 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 6.0732 ms
+2026-01-28 23:52:19.379 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 30.0999ms
+2026-01-28 23:52:19.397 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 57
+2026-01-28 23:52:19.409 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:19.413 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:52:19.419 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:52:19.434 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:52:19.618 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:52:19.629 +05:00 [INF] User logged in successfully: user@taskmanagement.com
+2026-01-28 23:52:19.633 +05:00 [INF] User logged in: user@taskmanagement.com
+2026-01-28 23:52:19.638 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:52:19.645 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 216.7419ms
+2026-01-28 23:52:19.650 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:52:19.656 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 246.4558 ms
+2026-01-28 23:52:19.663 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 266.559ms
+2026-01-28 23:52:19.709 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:19.715 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:19.717 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 2.2070 ms
+2026-01-28 23:52:19.721 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:19.723 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 14.1806ms
+2026-01-28 23:52:19.728 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:19.740 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:19.741 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 12.5494 ms
+2026-01-28 23:52:19.748 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:19.753 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 31.6371ms
+2026-01-28 23:52:19.758 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:52:19.775 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:52:19.780 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:52:19.785 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:52:19.789 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 41.7397 ms
+2026-01-28 23:52:19.798 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 57.9553ms
+2026-01-28 23:52:19.813 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:19.822 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:19.825 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:52:19.833 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:52:19.837 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:52:19.839 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:52:19.842 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 19.3764 ms
+2026-01-28 23:52:19.846 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 32.2767ms
+2026-01-28 23:52:33.903 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:52:33.920 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:33.925 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 4.8975 ms
+2026-01-28 23:52:33.935 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 32.2496ms
+2026-01-28 23:52:33.951 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:52:33.964 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:33.969 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:52:33.974 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:52:33.990 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:52:34.173 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:52:34.185 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:52:34.190 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:52:34.195 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:52:34.203 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 217.8908ms
+2026-01-28 23:52:34.209 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:52:34.215 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 250.9227 ms
+2026-01-28 23:52:34.226 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 274.8214ms
+2026-01-28 23:52:34.329 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:34.336 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:34.361 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:34.380 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:34.383 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 22.4512 ms
+2026-01-28 23:52:34.388 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 8.9177 ms
+2026-01-28 23:52:34.398 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 68.4283ms
+2026-01-28 23:52:34.410 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 73.8513ms
+2026-01-28 23:52:34.426 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:34.452 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:34.455 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:52:34.463 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:52:34.468 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:52:34.470 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:52:34.473 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 21.1004 ms
+2026-01-28 23:52:34.477 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 51.4086ms
+2026-01-28 23:52:34.487 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:34.493 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:34.495 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:52:34.502 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:52:34.504 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:52:34.506 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:52:34.509 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 15.4474 ms
+2026-01-28 23:52:34.514 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 26.6773ms
+2026-01-28 23:52:42.925 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:52:42.941 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:42.945 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 4.3856 ms
+2026-01-28 23:52:42.957 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 31.8818ms
+2026-01-28 23:52:42.973 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:52:42.987 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:42.991 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:52:42.996 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:52:43.011 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:52:43.212 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:52:43.223 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:52:43.227 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:52:43.231 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:52:43.239 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 232.711ms
+2026-01-28 23:52:43.246 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:52:43.252 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 265.2194 ms
+2026-01-28 23:52:43.261 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 287.2845ms
+2026-01-28 23:52:43.291 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:43.303 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:43.305 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:43.306 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 3.3949 ms
+2026-01-28 23:52:43.313 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:43.320 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 29.0788ms
+2026-01-28 23:52:43.325 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 11.6359 ms
+2026-01-28 23:52:43.333 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:43.338 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 32.923ms
+2026-01-28 23:52:43.346 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:43.364 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:52:43.374 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:52:43.380 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:52:43.385 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:52:43.390 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 43.7850 ms
+2026-01-28 23:52:43.398 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 64.8755ms
+2026-01-28 23:52:43.416 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:52:43.424 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:52:43.428 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:52:43.437 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:52:43.441 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:52:43.445 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:52:43.453 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 28.7981 ms
+2026-01-28 23:52:43.460 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 43.5373ms
+2026-01-28 23:53:45.564 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:53:45.578 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:53:45.581 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 3.8178 ms
+2026-01-28 23:53:45.592 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 28.541ms
+2026-01-28 23:53:45.610 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:53:45.623 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:53:45.629 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:53:45.634 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:53:45.649 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:53:45.834 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:53:45.846 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:53:45.850 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:53:45.855 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:53:45.862 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 217.6099ms
+2026-01-28 23:53:45.869 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:53:45.874 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 251.2301 ms
+2026-01-28 23:53:45.882 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 272.1777ms
+2026-01-28 23:53:45.914 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:53:45.922 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:53:45.926 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:53:45.928 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 6.4752 ms
+2026-01-28 23:53:45.940 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:53:45.946 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 31.516ms
+2026-01-28 23:53:45.949 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 8.8478 ms
+2026-01-28 23:53:45.957 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:53:45.962 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 36.4395ms
+2026-01-28 23:53:45.971 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:53:45.984 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:53:45.991 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:53:45.994 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:53:45.998 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:53:46.002 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 31.3869 ms
+2026-01-28 23:53:46.009 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 52.4536ms
+2026-01-28 23:53:46.024 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:53:46.032 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:53:46.037 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:53:46.044 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:53:46.047 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:53:46.049 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:53:46.052 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 19.4829 ms
+2026-01-28 23:53:46.057 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 33.0187ms
+2026-01-28 23:54:14.232 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:54:14.251 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:54:14.259 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 7.8259 ms
+2026-01-28 23:54:14.268 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 35.9295ms
+2026-01-28 23:54:14.284 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 67
+2026-01-28 23:54:14.297 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:54:14.301 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:54:14.307 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:54:14.320 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:54:14.491 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:54:14.499 +05:00 [INF] User logged in successfully: syedbasimali125@gmail.com
+2026-01-28 23:54:14.504 +05:00 [INF] User logged in: syedbasimali125@gmail.com
+2026-01-28 23:54:14.508 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:54:14.516 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 199.9411ms
+2026-01-28 23:54:14.523 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:54:14.527 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 230.9630 ms
+2026-01-28 23:54:14.535 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 250.5833ms
+2026-01-28 23:54:14.587 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:54:14.592 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:54:14.594 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:54:14.603 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:54:14.605 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 11.6566 ms
+2026-01-28 23:54:14.609 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 6.2593 ms
+2026-01-28 23:54:14.614 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 27.4715ms
+2026-01-28 23:54:14.621 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 28.1809ms
+2026-01-28 23:54:14.634 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:54:14.663 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:54:14.667 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:54:14.678 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:54:14.684 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:54:14.689 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:54:14.693 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 30.0601 ms
+2026-01-28 23:54:14.700 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 66.4805ms
+2026-01-28 23:54:14.715 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:54:14.724 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:54:14.727 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:54:14.734 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:54:14.737 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:54:14.739 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:54:14.742 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 17.7880 ms
+2026-01-28 23:54:14.749 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 33.179ms
+2026-01-28 23:56:08.229 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:56:08.243 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:08.247 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 4.3478 ms
+2026-01-28 23:56:08.260 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 30.6919ms
+2026-01-28 23:56:08.277 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:08.289 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:08.294 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:08.299 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:08.315 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:08.496 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:08.507 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:08.511 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:08.514 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:08.521 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 211.2643ms
+2026-01-28 23:56:08.528 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:08.533 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 244.5093 ms
+2026-01-28 23:56:08.542 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 264.931ms
+2026-01-28 23:56:08.573 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:08.577 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:08.584 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:08.594 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:08.596 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 11.5024 ms
+2026-01-28 23:56:08.599 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 5.0279 ms
+2026-01-28 23:56:08.605 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 32.655ms
+2026-01-28 23:56:08.611 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 34.3675ms
+2026-01-28 23:56:08.619 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:08.638 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:08.641 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:08.650 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:08.655 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:08.659 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:08.663 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 25.9154 ms
+2026-01-28 23:56:08.671 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 51.1264ms
+2026-01-28 23:56:08.686 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:08.696 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:08.698 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:08.704 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:08.707 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:08.708 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:08.710 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 14.8311 ms
+2026-01-28 23:56:08.715 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 29.5977ms
+2026-01-28 23:56:30.739 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:56:30.750 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:30.757 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 6.4068 ms
+2026-01-28 23:56:30.765 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 25.626ms
+2026-01-28 23:56:30.781 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:30.794 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:30.798 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:30.805 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:30.818 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:31.000 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:31.011 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:31.015 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:31.021 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:31.027 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 213.6437ms
+2026-01-28 23:56:31.032 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:31.039 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 245.0591 ms
+2026-01-28 23:56:31.047 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 266.2214ms
+2026-01-28 23:56:31.099 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:31.104 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:31.130 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:31.137 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:31.140 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 9.8187 ms
+2026-01-28 23:56:31.141 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 4.5907 ms
+2026-01-28 23:56:31.145 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 46.5938ms
+2026-01-28 23:56:31.151 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 46.7398ms
+2026-01-28 23:56:31.160 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:31.182 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:31.186 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:31.195 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:31.200 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:31.203 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:31.206 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 24.5020 ms
+2026-01-28 23:56:31.214 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 54.6193ms
+2026-01-28 23:56:31.229 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:31.239 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:31.242 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:31.248 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:31.250 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:31.253 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:31.256 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 16.9296 ms
+2026-01-28 23:56:31.260 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 31.6414ms
+2026-01-28 23:56:32.515 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:32.533 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:32.541 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:32.546 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:32.561 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:32.746 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:32.761 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:32.766 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:32.774 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:32.782 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 226.3309ms
+2026-01-28 23:56:32.790 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:32.794 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 261.0780 ms
+2026-01-28 23:56:32.804 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 289.9114ms
+2026-01-28 23:56:32.842 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:32.849 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:32.854 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:32.865 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:32.870 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:32.873 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:32.875 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 26.1637 ms
+2026-01-28 23:56:32.880 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 37.889ms
+2026-01-28 23:56:32.893 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:32.897 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:32.900 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:32.905 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:32.908 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:32.911 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:32.914 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 17.2517 ms
+2026-01-28 23:56:32.920 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 27.1933ms
+2026-01-28 23:56:33.762 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:33.777 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:33.781 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:33.790 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:33.804 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:33.995 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:34.006 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:34.010 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:34.014 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:34.018 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 219.5516ms
+2026-01-28 23:56:34.022 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:34.025 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 248.3025 ms
+2026-01-28 23:56:34.029 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 266.4066ms
+2026-01-28 23:56:34.048 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:34.054 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:34.057 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:34.071 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:34.074 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:34.076 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:34.079 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 25.2613 ms
+2026-01-28 23:56:34.084 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 36.103ms
+2026-01-28 23:56:34.097 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:34.104 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:34.106 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:34.112 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:34.114 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:34.116 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:34.119 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 15.6191 ms
+2026-01-28 23:56:34.124 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 26.9316ms
+2026-01-28 23:56:34.839 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:34.866 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:34.873 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:34.879 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:34.892 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:35.095 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:35.107 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:35.112 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:35.116 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:35.125 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 236.5566ms
+2026-01-28 23:56:35.131 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:35.137 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 271.3918 ms
+2026-01-28 23:56:35.146 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 306.538ms
+2026-01-28 23:56:35.203 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:35.219 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:35.224 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:35.232 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:35.236 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:35.239 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:35.242 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 23.1908 ms
+2026-01-28 23:56:35.247 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 43.8455ms
+2026-01-28 23:56:35.256 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:35.262 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:35.264 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:35.271 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:35.274 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:35.276 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:35.278 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 15.5583 ms
+2026-01-28 23:56:35.282 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 26.1337ms
+2026-01-28 23:56:37.077 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:56:37.092 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:37.096 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 3.9662 ms
+2026-01-28 23:56:37.108 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 30.8161ms
+2026-01-28 23:56:37.126 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:37.140 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:37.145 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:37.150 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:37.164 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:37.394 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:37.406 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:37.410 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:37.415 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:37.423 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 262.3981ms
+2026-01-28 23:56:37.429 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:37.434 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 294.3991 ms
+2026-01-28 23:56:37.443 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 317.1616ms
+2026-01-28 23:56:37.476 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:37.483 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:37.488 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 4.2940 ms
+2026-01-28 23:56:37.489 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:37.494 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 18.0274ms
+2026-01-28 23:56:37.499 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:37.508 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:37.509 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 9.5614 ms
+2026-01-28 23:56:37.514 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:37.517 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 27.5964ms
+2026-01-28 23:56:37.519 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:37.530 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:37.532 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:37.534 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:37.536 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 21.9595 ms
+2026-01-28 23:56:37.539 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 31.5502ms
+2026-01-28 23:56:37.552 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:37.559 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:37.561 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:37.566 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:37.570 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:37.572 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:37.575 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 16.3060 ms
+2026-01-28 23:56:37.579 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 27.0775ms
+2026-01-28 23:56:38.316 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:38.329 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:38.333 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:38.338 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:38.348 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:38.555 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:38.565 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:38.569 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:38.573 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:38.580 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 237.0705ms
+2026-01-28 23:56:38.586 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:38.591 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 261.7151 ms
+2026-01-28 23:56:38.600 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 283.6541ms
+2026-01-28 23:56:38.637 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:38.644 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:38.647 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:38.656 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:38.661 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:38.663 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:38.665 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 20.6485 ms
+2026-01-28 23:56:38.673 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 36.5371ms
+2026-01-28 23:56:38.688 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:38.697 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:38.699 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:38.707 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:38.710 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:38.712 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:38.715 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 18.3814 ms
+2026-01-28 23:56:38.720 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 31.7267ms
+2026-01-28 23:56:39.371 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:39.383 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:39.389 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:39.394 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:39.410 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:39.605 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:39.616 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:39.621 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:39.626 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:39.633 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 227.1436ms
+2026-01-28 23:56:39.639 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:39.644 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 261.5173 ms
+2026-01-28 23:56:39.654 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 282.7135ms
+2026-01-28 23:56:39.680 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:39.689 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:39.693 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:39.706 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:39.709 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:39.711 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:39.713 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 24.7144 ms
+2026-01-28 23:56:39.718 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 38.5437ms
+2026-01-28 23:56:39.728 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:39.734 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:39.738 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:39.745 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:39.749 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:39.753 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:39.755 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 20.9963 ms
+2026-01-28 23:56:39.762 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 33.788ms
+2026-01-28 23:56:40.287 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:40.298 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:40.305 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:40.311 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:40.328 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:40.516 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:40.526 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:40.531 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:40.535 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:40.541 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 217.9431ms
+2026-01-28 23:56:40.545 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:40.547 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 249.2563 ms
+2026-01-28 23:56:40.552 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 264.9662ms
+2026-01-28 23:56:40.578 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:40.583 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:40.586 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:40.592 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:40.595 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:40.598 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:40.605 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 22.2217 ms
+2026-01-28 23:56:40.614 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 36.2438ms
+2026-01-28 23:56:40.634 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:40.647 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:40.651 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:40.660 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:40.664 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:40.666 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:40.670 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 23.1652 ms
+2026-01-28 23:56:40.675 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 40.9199ms
+2026-01-28 23:56:41.308 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:41.324 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:41.329 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:41.336 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:41.349 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:41.555 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:41.565 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:41.571 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:41.575 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:41.582 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 237.0929ms
+2026-01-28 23:56:41.590 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:41.596 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 271.2429 ms
+2026-01-28 23:56:41.606 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 297.8264ms
+2026-01-28 23:56:41.642 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:41.649 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:41.655 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:41.665 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:41.669 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:41.673 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:41.675 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 26.0647 ms
+2026-01-28 23:56:41.680 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 38.3498ms
+2026-01-28 23:56:41.693 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:41.699 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:41.704 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:41.708 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:41.710 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:41.714 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:41.716 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 16.5766 ms
+2026-01-28 23:56:41.724 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 31.0553ms
+2026-01-28 23:56:42.291 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:56:42.304 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:42.308 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 3.9040 ms
+2026-01-28 23:56:42.315 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 23.5867ms
+2026-01-28 23:56:42.326 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:56:42.336 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:42.339 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:42.343 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:56:42.357 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:56:42.543 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:56:42.553 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:56:42.557 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:56:42.560 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:56:42.566 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 216.608ms
+2026-01-28 23:56:42.572 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:56:42.576 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 240.4643 ms
+2026-01-28 23:56:42.585 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 258.7623ms
+2026-01-28 23:56:42.622 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:42.625 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:42.629 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:42.637 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:42.638 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 9.8706 ms
+2026-01-28 23:56:42.640 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 3.1314 ms
+2026-01-28 23:56:42.645 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 23.0468ms
+2026-01-28 23:56:42.649 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 23.9036ms
+2026-01-28 23:56:42.660 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:42.678 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:42.681 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:42.689 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:42.693 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:42.696 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:42.700 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 22.0376 ms
+2026-01-28 23:56:42.706 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 45.9779ms
+2026-01-28 23:56:42.715 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:56:42.722 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:56:42.725 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:56:42.729 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:56:42.731 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:56:42.734 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:56:42.736 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 13.1309 ms
+2026-01-28 23:56:42.739 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 24.2973ms
+2026-01-28 23:57:04.004 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:57:04.017 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:04.020 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 3.8790 ms
+2026-01-28 23:57:04.029 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 25.0635ms
+2026-01-28 23:57:04.045 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:57:04.058 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:04.062 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:57:04.069 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:57:04.082 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:57:04.272 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:57:04.284 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:57:04.288 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:57:04.293 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:57:04.301 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 224.3507ms
+2026-01-28 23:57:04.307 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:57:04.312 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 254.3158 ms
+2026-01-28 23:57:04.322 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 277.1721ms
+2026-01-28 23:57:04.384 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:04.390 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:04.401 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:04.408 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:04.410 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 9.9326 ms
+2026-01-28 23:57:04.412 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 3.4723 ms
+2026-01-28 23:57:04.418 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 33.2442ms
+2026-01-28 23:57:04.421 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 31.5439ms
+2026-01-28 23:57:04.427 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:04.440 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:04.444 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:57:04.454 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:57:04.458 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:57:04.462 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:57:04.467 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 26.8322 ms
+2026-01-28 23:57:04.473 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 46.5123ms
+2026-01-28 23:57:04.485 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:04.493 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:04.499 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:57:04.506 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:57:04.509 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:57:04.512 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:57:04.514 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 20.8320 ms
+2026-01-28 23:57:04.519 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 33.4874ms
+2026-01-28 23:57:07.238 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 59
+2026-01-28 23:57:07.250 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:07.254 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:57:07.259 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:57:07.272 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:57:07.470 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:57:07.481 +05:00 [INF] User logged in successfully: admin@taskmanagement.com
+2026-01-28 23:57:07.486 +05:00 [INF] User logged in: admin@taskmanagement.com
+2026-01-28 23:57:07.490 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:57:07.496 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 227.9179ms
+2026-01-28 23:57:07.504 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:57:07.509 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 258.2783 ms
+2026-01-28 23:57:07.518 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 280.1013ms
+2026-01-28 23:57:07.561 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:07.575 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:07.581 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:57:07.595 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:57:07.598 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:57:07.600 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:57:07.604 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 28.2347 ms
+2026-01-28 23:57:07.609 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 48.4391ms
+2026-01-28 23:57:07.621 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:07.629 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:07.632 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:57:07.638 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:57:07.641 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:57:07.644 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:57:07.649 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 20.7977 ms
+2026-01-28 23:57:07.656 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 34.5858ms
+2026-01-28 23:57:20.540 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - null null
+2026-01-28 23:57:20.555 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:20.559 +05:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 3.9838 ms
+2026-01-28 23:57:20.570 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/auth/login - 204 null null 30.2222ms
+2026-01-28 23:57:20.585 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 67
+2026-01-28 23:57:20.598 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:20.602 +05:00 [INF] Executing endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:57:20.607 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(TaskManagement.API.Models.DTOs.LoginDto) on controller TaskManagement.API.Controllers.AuthController (TaskManagement.API).
+2026-01-28 23:57:20.621 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-01-28 23:57:20.801 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-01-28 23:57:20.812 +05:00 [INF] User logged in successfully: syedbasimali125@gmail.com
+2026-01-28 23:57:20.816 +05:00 [INF] User logged in: syedbasimali125@gmail.com
+2026-01-28 23:57:20.820 +05:00 [INF] Executing OkObjectResult, writing value of type 'TaskManagement.API.Models.DTOs.AuthResponseDto'.
+2026-01-28 23:57:20.827 +05:00 [INF] Executed action TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API) in 211.9458ms
+2026-01-28 23:57:20.833 +05:00 [INF] Executed endpoint 'TaskManagement.API.Controllers.AuthController.Login (TaskManagement.API)'
+2026-01-28 23:57:20.837 +05:00 [INF] HTTP POST /api/auth/login responded 200 in 239.0994 ms
+2026-01-28 23:57:20.846 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 261.0322ms
+2026-01-28 23:57:20.902 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:20.908 +05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:20.910 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:20.917 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:20.922 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 12.1020 ms
+2026-01-28 23:57:20.924 +05:00 [INF] HTTP OPTIONS /api/tasks/statistics responded 204 in 6.9432 ms
+2026-01-28 23:57:20.930 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 27.9824ms
+2026-01-28 23:57:20.937 +05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/tasks/statistics - 204 null null 29.3162ms
+2026-01-28 23:57:20.949 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:20.972 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:20.977 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:57:20.988 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:57:20.993 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:57:20.998 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:57:21.003 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 30.4914 ms
+2026-01-28 23:57:21.011 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 62.1231ms
+2026-01-28 23:57:21.025 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - null null
+2026-01-28 23:57:21.035 +05:00 [INF] CORS policy execution successful.
+2026-01-28 23:57:21.038 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-01-28 23:57:21.044 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-01-28 23:57:21.047 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-01-28 23:57:21.049 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-01-28 23:57:21.051 +05:00 [INF] HTTP GET /api/tasks/statistics responded 401 in 16.2459 ms
+2026-01-28 23:57:21.055 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/tasks/statistics - 401 0 null 30.0544ms
