@@ -1,4 +1,4 @@
-﻿
+
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
@@ -98,9 +98,9 @@ namespace TaskManagement.Tests
             context.Users.Add(user);
 
             context.Tasks.AddRange(
-                new TaskItem { Title = "Task 1", Status = TaskStatus.Pending, AssignedToUserId = "user1", AssignedToUser = user },
-                new TaskItem { Title = "Task 2", Status = TaskStatus.InProgress, AssignedToUserId = "user1", AssignedToUser = user },
-                new TaskItem { Title = "Task 3", Status = TaskStatus.Completed, AssignedToUserId = "user1", AssignedToUser = user }
+                new TaskItem { Title = "Task 1", Status = TaskManagement.API.Models.TaskStatus.Pending, AssignedToUserId = "user1", AssignedToUser = user },
+                new TaskItem { Title = "Task 2", Status = TaskManagement.API.Models.TaskStatus.InProgress, AssignedToUserId = "user1", AssignedToUser = user },
+                new TaskItem { Title = "Task 3", Status = TaskManagement.API.Models.TaskStatus.Completed, AssignedToUserId = "user1", AssignedToUser = user }
             );
             await context.SaveChangesAsync();
 
@@ -143,8 +143,8 @@ namespace TaskManagement.Tests
             context.Users.Add(user);
 
             context.Tasks.AddRange(
-                new TaskItem { Title = "Task 1", Status = TaskStatus.Pending, AssignedToUserId = "user1", AssignedToUser = user },
-                new TaskItem { Title = "Task 2", Status = TaskStatus.Completed, AssignedToUserId = "user1", AssignedToUser = user }
+                new TaskItem { Title = "Task 1", Status = TaskManagement.API.Models.TaskStatus.Pending, AssignedToUserId = "user1", AssignedToUser = user },
+                new TaskItem { Title = "Task 2", Status = TaskManagement.API.Models.TaskStatus.Completed, AssignedToUserId = "user1", AssignedToUser = user }
             );
             await context.SaveChangesAsync();
 
@@ -154,6 +154,53 @@ namespace TaskManagement.Tests
             // Assert
             Assert.Single(result);
             Assert.Equal("Task 1", result[0].Title);
+        }
+
+        [Fact]
+        public async Task GetTaskByIdAsync_ReturnsNull_WhenTaskNotFound()
+        {
+            var context = GetInMemoryDbContext();
+            var logger = Mock.Of<ILogger<TaskService>>();
+            var hubContext = new Mock<IHubContext<TaskHub>>();
+            var service = new TaskService(context, logger, hubContext.Object);
+
+            var result = await service.GetTaskByIdAsync(999, "user1", false);
+
+            Assert.Null(result);
+        }
+
+        [Fact]
+        public async Task GetTaskByIdAsync_ReturnsNull_WhenUserNotAuthorized()
+        {
+            var context = GetInMemoryDbContext();
+            var logger = Mock.Of<ILogger<TaskService>>();
+            var hubContext = new Mock<IHubContext<TaskHub>>();
+            var service = new TaskService(context, logger, hubContext.Object);
+
+            var user1 = new ApplicationUser { Id = "user1", FirstName = "U", LastName = "1", Email = "u1@t.com", UserName = "u1@t.com" };
+            var user2 = new ApplicationUser { Id = "user2", FirstName = "U", LastName = "2", Email = "u2@t.com", UserName = "u2@t.com" };
+            context.Users.AddRange(user1, user2);
+            context.Tasks.Add(new TaskItem { Title = "Other task", AssignedToUserId = "user2", AssignedToUser = user2 });
+            await context.SaveChangesAsync();
+
+            var taskId = context.Tasks.First().Id;
+            var result = await service.GetTaskByIdAsync(taskId, "user1", isAdmin: false);
+
+            Assert.Null(result);
+        }
+
+        [Fact]
+        public async Task UpdateTaskAsync_ReturnsNull_WhenTaskNotFound()
+        {
+            var context = GetInMemoryDbContext();
+            var logger = Mock.Of<ILogger<TaskService>>();
+            var hubContext = new Mock<IHubContext<TaskHub>>();
+            var service = new TaskService(context, logger, hubContext.Object);
+
+            var dto = new CreateTaskDto { Title = "Updated", Description = "D", Status = "InProgress", Priority = "High" };
+            var result = await service.UpdateTaskAsync(999, dto, "user1", false);
+
+            Assert.Null(result);
         }
     }
 }

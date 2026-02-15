@@ -113,8 +113,7 @@
               "RelativeToolTip": "Models\\DTOs\\RegisterDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:18:27.284Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T18:18:27.284Z"
             },
             {
               "$type": "Document",
@@ -126,8 +125,7 @@
               "RelativeToolTip": "Models\\DTOs\\TaskDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:12:07.059Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:12:07.059Z"
             },
             {
               "$type": "Document",
@@ -139,8 +137,7 @@
               "RelativeToolTip": "Models\\DTOs\\TaskStatisticsDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:13:43.788Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:13:43.788Z"
             },
             {
               "$type": "Document",
@@ -152,8 +149,7 @@
               "RelativeToolTip": "Models\\ApplicationUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:16:00.407Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T18:16:00.407Z"
             },
             {
               "$type": "Document",
@@ -165,8 +161,7 @@
               "RelativeToolTip": "Models\\TaskItem.cs",
               "ViewState": "AgIAACQAAAAAAAAAAAAiwC4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:17:26.539Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T18:17:26.539Z"
             },
             {
               "$type": "Document",
@@ -178,8 +173,7 @@
               "RelativeToolTip": "Services\\AuthService.cs",
               "ViewState": "AgIAAIAAAAAAAAAAAAAAAIAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:17:00.553Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:17:00.553Z"
             },
             {
               "$type": "Document",
@@ -191,8 +185,7 @@
               "RelativeToolTip": "Services\\IAuthService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:16:16.952Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:16:16.952Z"
             },
             {
               "$type": "Document",
@@ -204,8 +197,7 @@
               "RelativeToolTip": "Services\\ITaskService.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAIwA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:17:40.545Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:17:40.545Z"
             },
             {
               "$type": "Document",
@@ -217,8 +209,7 @@
               "RelativeToolTip": "Services\\TaskService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:18:32.113Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:18:32.113Z"
             },
             {
               "$type": "Document",
@@ -230,8 +221,7 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-12T18:13:34.386Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T18:13:34.386Z"
             },
             {
               "$type": "Document",
@@ -241,7 +231,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAOgAAAAAAAAAAAAAAOgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAANkAAAAAAAAAAAAAAOgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-12T18:12:58.855Z",
               "EditorCaption": ""
@@ -256,8 +246,7 @@
               "RelativeToolTip": "Models\\DTOs\\LoginDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:10:44.375Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:10:44.375Z"
             },
             {
               "$type": "Document",
@@ -269,8 +258,7 @@
               "RelativeToolTip": "Models\\DTOs\\CreateTaskDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:13:10.486Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:13:10.486Z"
             },
             {
               "$type": "Document",
@@ -282,8 +270,7 @@
               "RelativeToolTip": "Models\\DTOs\\AuthResponseDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:11:28.066Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:11:28.066Z"
             },
             {
               "$type": "Document",
@@ -295,8 +282,7 @@
               "RelativeToolTip": "Middleware\\ExceptionHandlingMiddleware.cs",
               "ViewState": "AgIAAC8AAAAAAAAAAAAgwC0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:12:35.525Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T18:12:35.525Z"
             },
             {
               "$type": "Document",
@@ -308,8 +294,7 @@
               "RelativeToolTip": "Hubs\\TaskHub.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAowDIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:14:59.739Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T18:14:59.739Z"
             },
             {
               "$type": "Document",
@@ -321,8 +306,7 @@
               "RelativeToolTip": "Data\\DbInitializer.cs",
               "ViewState": "AgIAAD0AAAAAAAAAAAAQwFwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:15:33.245Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:15:33.245Z"
             },
             {
               "$type": "Document",
@@ -334,8 +318,7 @@
               "RelativeToolTip": "Data\\ApplicationDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:14:47.156Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T12:14:47.156Z"
             },
             {
               "$type": "Document",
@@ -347,8 +330,7 @@
               "RelativeToolTip": "Controllers\\UserController.cs",
               "ViewState": "AgIAAEEAAAAAAAAAAAAgwDYAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T15:19:44.314Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-14T15:19:44.314Z"
             },
             {
               "$type": "Document",
@@ -360,8 +342,7 @@
               "RelativeToolTip": "Controllers\\TasksController.cs",
               "ViewState": "AgIAAMgAAAAAAAAAAAAmwNcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T15:18:10.953Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-14T15:18:10.953Z"
             },
             {
               "$type": "Document",
@@ -373,8 +354,7 @@
               "RelativeToolTip": "Controllers\\AuthController.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAYwDEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T13:11:23.997Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-13T13:11:23.997Z"
             },
             {
               "$type": "Document",
