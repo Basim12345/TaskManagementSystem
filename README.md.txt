@@ -37,6 +37,110 @@ A full-stack **Task Management** application with a **C# (ASP.NET Core 8)** back
 - Serilog
 - All UI and client logic is in **React.js with JavaScript**
 
+🔍 COMPLETE GUIDE: Clone & Test Repository
+
+STEP 1: Create a Test Folder
+STEP 2: Clone Your Repository
+```bash
+git clone https://github.com/Basim12345/TaskManagementSystem.git
+
+**You should see:**
+```
+Cloning into 'TaskManagementSystem'...
+remote: Counting objects: ...
+remote: Compressing objects: ...
+Receiving objects: 100%
+done.
+
+STEP 3: Verify All Files Are There
+```bash
+dir
+
+**You should see:**
+```
+TaskManagement.API
+TaskManagement.Tests
+taskmanagement-frontend
+TaskManagementSystem.sln
+.gitignore
+README.md
+
+PART 1: TEST BACKEND
+```bash
+dotnet restore
+
+**You should see:**
+
+Restored C:\...\TaskManagement.API.csproj
+
+STEP 6: Create Database
+First, install EF tools if not already installed:
+```bash
+dotnet tool install --global dotnet-ef
+
+Then create a database:
+```bash
+dotnet ef database update
+
+**You should see:**
+
+Build started...
+Build succeeded.
+Applying migration '..._InitialCreate'
+Done.
+
+STEP 7: Run Backend
+```bash
+dotnet run
+
+**You should see:**
+```
+✓ Role created: Admin
+✓ Role created: User
+✓ Admin user created: admin@taskmanagement.com / Admin@123
+✓ Regular user created: user@taskmanagement.com / User@123
+✓ Database initialization completed
+info: Now listening on: http://localhost:5000
+
+STEP 8: Test Backend in Browser
+
+Open a browser and go to:
+
+http://localhost:5000/swagger
+
+PART 2: TEST FRONTEND
+STEP 10: Open NEW Terminal
+
+STEP 12: Install Node Packages
+```bash
+npm install
+
+**You should see:**
+```
+added 1500 packages in 45s
+
+STEP 13: Start Frontend
+```bash
+npm start
+```
+**You should see:**
+```
+Compiled successfully!
+
+You can now view taskmanagement-frontend in the browser.
+
+  Local:            http://localhost:3000
+ 
+```
+The browser opens automatically to http://localhost:3000
+
+PART 4: TEST UNIT TESTS
+
+STEP 22: Open NEW Terminal
+```bash
+dotnet restore
+dotnet test
+
 ## 🚀 Setup Instructions
 
 ### Prerequisites
