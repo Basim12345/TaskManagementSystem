@@ -59,7 +59,8 @@ TaskManagementSystem/
 │   └── run-sonar.ps1
 ├── README.md                    # This file
 ├── TECH_STACK.md
-├── GITHUB_SUBMISSION_GUIDE.md   # How to submit / how to clone and run
+├── GITHUB_SUBMISSION_GUIDE.md   # How to submit (terminal) / how to clone and run
+├── GITHUB_UPLOAD_ALTERNATIVES.md # Upload without terminal (GitHub Desktop or web)
 ├── QUICK_START.md               # Short backend/frontend commands
 ├── BACKEND_RUN_GUIDE.md         # Detailed backend guide
 ├── FRONTEND_RUN_GUIDE.md        # Detailed frontend guide
@@ -185,7 +186,8 @@ npm test -- --coverage --watchAll=false
 |----------|-------------|
 | [README.md](README.md) | This file – overview and quick run |
 | [TECH_STACK.md](TECH_STACK.md) | Backend (C#) and frontend (React.js) stack |
-| [GITHUB_SUBMISSION_GUIDE.md](GITHUB_SUBMISSION_GUIDE.md) | How to upload to GitHub and how mentors can clone and run |
+| [GITHUB_SUBMISSION_GUIDE.md](GITHUB_SUBMISSION_GUIDE.md) | How to upload to GitHub (terminal) and how mentors can clone and run |
+| [GITHUB_UPLOAD_ALTERNATIVES.md](GITHUB_UPLOAD_ALTERNATIVES.md) | **Upload without terminal:** GitHub Desktop or website upload (step-by-step) |
 | [QUICK_START.md](QUICK_START.md) | Short backend/frontend commands |
 | [BACKEND_RUN_GUIDE.md](BACKEND_RUN_GUIDE.md) | Detailed backend setup and run |
 | [FRONTEND_RUN_GUIDE.md](FRONTEND_RUN_GUIDE.md) | Detailed frontend setup and run |

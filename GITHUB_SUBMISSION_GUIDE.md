@@ -2,9 +2,11 @@
 
 This guide explains how to **upload** the Task Management System to GitHub and how **mentors** can **clone, open, and run** the full project (backend, frontend, and tests) on their system.
 
+> **Having errors with the terminal?** Use a different approach with **no terminal required**: see **[GITHUB_UPLOAD_ALTERNATIVES.md](GITHUB_UPLOAD_ALTERNATIVES.md)** for step-by-step instructions using **GitHub Desktop** or **GitHub website upload**. Your mentors will still get the same repo and can run the code the same way.
+
 ---
 
-## Part 1: Uploading Your Code to GitHub (For You)
+## Part 1: Uploading Your Code to GitHub (For You) – Terminal Method
 
 Follow these steps to put your entire project on GitHub in a proper, formal arrangement.
 
