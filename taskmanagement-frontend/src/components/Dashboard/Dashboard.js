@@ -50,28 +50,28 @@ const Dashboard = () => {
                     <h1>Dashboard</h1>
                     <div className="stats-grid">
                         <div className="stat-card pending">
-                            <div className="stat-icon">??</div>
+                            <div className="stat-icon">⏳</div>
                             <div className="stat-info">
                                 <h3>{statistics.PendingCount}</h3>
                                 <p>Pending Tasks</p>
                             </div>
                         </div>
                         <div className="stat-card inprogress">
-                            <div className="stat-icon">?</div>
+                            <div className="stat-icon">🔄</div>
                             <div className="stat-info">
                                 <h3>{statistics.InProgressCount}</h3>
                                 <p>In Progress</p>
                             </div>
                         </div>
                         <div className="stat-card completed">
-                            <div className="stat-icon">?</div>
+                            <div className="stat-icon">✅</div>
                             <div className="stat-info">
                                 <h3>{statistics.CompletedCount}</h3>
                                 <p>Completed</p>
                             </div>
                         </div>
                         <div className="stat-card total">
-                            <div className="stat-icon">??</div>
+                            <div className="stat-icon">📋</div>
                             <div className="stat-info">
                                 <h3>{statistics.TotalCount}</h3>
                                 <p>Total Tasks</p>

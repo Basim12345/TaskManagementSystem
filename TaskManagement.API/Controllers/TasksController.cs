@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using System.Security.Claims;
 using System.Text;
@@ -28,15 +28,25 @@ namespace TaskManagement.API.Controllers
         [HttpGet]
         public async Task<IActionResult> GetTasks()
         {
-            var tasks = await _taskService.GetUserTasksAsync(GetUserId(), IsAdmin());
+            var userId = GetUserId();
+            _logger.LogInformation("CRUD GetTasks started. UserId={UserId}, IsAdmin={IsAdmin}", userId, IsAdmin());
+            var tasks = await _taskService.GetUserTasksAsync(userId, IsAdmin());
+            _logger.LogInformation("CRUD GetTasks completed. Count={Count}", tasks.Count);
             return Ok(tasks);
         }
 
         [HttpGet("{id}")]
         public async Task<IActionResult> GetTask(int id)
         {
+            _logger.LogInformation("CRUD GetTask started. TaskId={TaskId}, UserId={UserId}", id, GetUserId());
             var task = await _taskService.GetTaskByIdAsync(id, GetUserId(), IsAdmin());
-            return task == null ? NotFound(new { message = "Task not found" }) : Ok(task);
+            if (task == null)
+            {
+                _logger.LogWarning("CRUD GetTask not found or denied. TaskId={TaskId}", id);
+                return NotFound(new { message = "Task not found" });
+            }
+            _logger.LogInformation("CRUD GetTask completed. TaskId={TaskId}", id);
+            return Ok(task);
         }
 
         [HttpPost]
@@ -45,11 +55,14 @@ namespace TaskManagement.API.Controllers
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
 
+            _logger.LogInformation("CRUD CreateTask started. Title={Title}, UserId={UserId}", createTaskDto.Title, GetUserId());
             var task = await _taskService.CreateTaskAsync(createTaskDto, GetUserId());
-
             if (task == null)
+            {
+                _logger.LogWarning("CRUD CreateTask failed. Title={Title}", createTaskDto.Title);
                 return BadRequest(new { message = "Failed to create task" });
-
+            }
+            _logger.LogInformation("CRUD CreateTask completed. TaskId={TaskId}", task.Id);
             return CreatedAtAction(nameof(GetTask), new { id = task.Id }, task);
         }
 
@@ -59,22 +72,28 @@ namespace TaskManagement.API.Controllers
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
 
+            _logger.LogInformation("CRUD UpdateTask started. TaskId={TaskId}, UserId={UserId}", id, GetUserId());
             var task = await _taskService.UpdateTaskAsync(id, updateTaskDto, GetUserId(), IsAdmin());
-
             if (task == null)
+            {
+                _logger.LogWarning("CRUD UpdateTask not found or denied. TaskId={TaskId}", id);
                 return NotFound(new { message = "Task not found or access denied" });
-
+            }
+            _logger.LogInformation("CRUD UpdateTask completed. TaskId={TaskId}", id);
             return Ok(task);
         }
 
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteTask(int id)
         {
+            _logger.LogInformation("CRUD DeleteTask started. TaskId={TaskId}, UserId={UserId}", id, GetUserId());
             var result = await _taskService.DeleteTaskAsync(id, GetUserId(), IsAdmin());
-
             if (!result)
+            {
+                _logger.LogWarning("CRUD DeleteTask not found or denied. TaskId={TaskId}", id);
                 return NotFound(new { message = "Task not found or access denied" });
-
+            }
+            _logger.LogInformation("CRUD DeleteTask completed. TaskId={TaskId}", id);
             return NoContent();
         }
 
@@ -118,7 +137,7 @@ namespace TaskManagement.API.Controllers
             catch (Exception ex)
             {
                 _logger.LogError(ex, "Export failed");
-                return BadRequest(new { message = "Export failed", error = ex.Message });
+                return BadRequest(new { message = "Export failed." });
             }
         }
 
@@ -146,7 +165,7 @@ namespace TaskManagement.API.Controllers
             catch (Exception ex)
             {
                 _logger.LogError(ex, "CSV export failed");
-                return BadRequest(new { message = "CSV export failed", error = ex.Message });
+                return BadRequest(new { message = "CSV export failed." });
             }
         }
 
@@ -182,7 +201,7 @@ namespace TaskManagement.API.Controllers
             catch (Exception ex)
             {
                 _logger.LogError(ex, "Import failed");
-                return BadRequest(new { message = "Import failed", error = ex.Message });
+                return BadRequest(new { message = "Import failed." });
             }
         }
 

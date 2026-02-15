@@ -34,40 +34,61 @@ api.interceptors.response.use(
   }
 );
 
-// SignalR Connection
+// SignalR Connection - supports multiple listeners (e.g. TaskList + Notification center)
 let connection = null;
+const signalRListeners = [];
 
-export const initializeSignalR = (onTaskCreated, onTaskUpdated, onTaskDeleted) => {
+function ensureSignalRConnection() {
+  if (connection) return connection;
   const token = localStorage.getItem('token');
-  
   if (!token) {
     console.log('No token available for SignalR');
     return null;
   }
-  
   connection = new signalR.HubConnectionBuilder()
-    .withUrl('http://localhost:5000/taskHub', {
-      accessTokenFactory: () => token
-    })
+    .withUrl('http://localhost:5000/taskHub', { accessTokenFactory: () => token })
     .withAutomaticReconnect()
     .configureLogging(signalR.LogLevel.Information)
     .build();
 
-  connection.on('TaskCreated', onTaskCreated);
-  connection.on('TaskUpdated', onTaskUpdated);
-  connection.on('TaskDeleted', onTaskDeleted);
+  connection.on('TaskCreated', (task) => signalRListeners.forEach(l => l.onTaskCreated?.(task)));
+  connection.on('TaskUpdated', (task) => signalRListeners.forEach(l => l.onTaskUpdated?.(task)));
+  connection.on('TaskDeleted', (taskId) => signalRListeners.forEach(l => l.onTaskDeleted?.(taskId)));
 
   connection.start()
     .then(() => console.log('✓ SignalR Connected'))
     .catch(err => console.error('SignalR Error:', err));
-
   return connection;
+}
+
+/** Register a listener for SignalR task events. Call ensureSignalRConnection or initializeSignalR first. */
+export function addSignalRListener(handlers) {
+  signalRListeners.push(handlers);
+}
+
+export function removeSignalRListener(handlers) {
+  const i = signalRListeners.indexOf(handlers);
+  if (i !== -1) signalRListeners.splice(i, 1);
+}
+
+/** Initialize SignalR: pass callbacks to register them and start the connection. */
+export const initializeSignalR = (onTaskCreated, onTaskUpdated, onTaskDeleted) => {
+  if (onTaskCreated || onTaskUpdated || onTaskDeleted) {
+    addSignalRListener({
+      onTaskCreated: onTaskCreated ?? (() => {}),
+      onTaskUpdated: onTaskUpdated ?? (() => {}),
+      onTaskDeleted: onTaskDeleted ?? (() => {})
+    });
+  }
+  return ensureSignalRConnection();
 };
 
 export const stopSignalR = () => {
   if (connection) {
     connection.stop();
+    connection = null;
   }
+  signalRListeners.length = 0;
 };
 
 export const getSignalRConnectionState = () => {
@@ -115,6 +136,13 @@ export const taskService = {
 export const userService = {
   getProfile: () => api.get('/user/profile'),
   getAllUsers: () => api.get('/user/all')
+};
+
+// Analytics Services (Admin only)
+export const analyticsService = {
+  getOverview: () => api.get('/analytics/overview'),
+  getUserPerformance: () => api.get('/analytics/user-performance'),
+  getTaskTrend: (days = 30) => api.get(`/analytics/task-trend?days=${days}`)
 };
 
 export default api;

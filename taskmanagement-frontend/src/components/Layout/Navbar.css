@@ -1,74 +1,121 @@
+/* ===== Navbar - vibrant & polished ===== */
 .navbar {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-    position: sticky;
-    top: 0;
-    z-index: 100;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.35);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
 }
 
 .navbar-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 15px 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .navbar-logo {
-    color: white;
-    text-decoration: none;
-    font-size: 24px;
-    font-weight: bold;
+  color: white;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.02);
+  color: white;
 }
 
 .navbar-menu {
-    display: flex;
-    list-style: none;
-    align-items: center;
-    gap: 25px;
-    margin: 0;
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
 }
 
-    .navbar-menu a {
-        color: white;
-        text-decoration: none;
-        transition: opacity 0.3s;
-    }
+.navbar-menu a {
+  color: rgba(255, 255, 255, 0.95);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 10px;
+  transition: all 0.2s;
+}
 
-        .navbar-menu a:hover {
-            opacity: 0.8;
-        }
+.navbar-menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.navbar-notification-li {
+  display: flex;
+  align-items: center;
+}
 
 .user-name {
-    color: white;
-    font-weight: 500;
-    display: flex;
-    align-items: center;
-    gap: 8px;
+  color: white;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  font-size: 14px;
 }
 
 .admin-badge {
-    background: #ffc107;
-    color: #333;
-    padding: 2px 8px;
-    border-radius: 10px;
-    font-size: 11px;
-    font-weight: bold;
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  color: #1e293b;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .btn-sm {
-    padding: 8px 15px;
-    font-size: 13px;
+  padding: 10px 18px;
+  font-size: 14px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.navbar .btn-danger.btn-sm:hover {
+  background: rgba(255, 255, 255, 0.95);
+  color: #dc2626;
 }
 
 @media (max-width: 768px) {
-    .navbar-menu {
-        gap: 10px;
-        font-size: 14px;
-    }
+  .navbar-container {
+    padding: 12px 16px;
+  }
 
-    .navbar-logo {
-        font-size: 18px;
-    }
+  .navbar-menu {
+    gap: 4px;
+    font-size: 14px;
+  }
+
+  .navbar-menu a {
+    padding: 8px 12px;
+  }
+
+  .navbar-logo {
+    font-size: 20px;
+  }
+
+  .user-name {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
 }

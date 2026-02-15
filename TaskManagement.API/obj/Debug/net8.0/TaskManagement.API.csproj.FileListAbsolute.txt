@@ -235,3 +235,6 @@ C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API\obj\Debug\net8.
 C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API\obj\Debug\net8.0\TaskManagement.API.pdb
 C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API\obj\Debug\net8.0\TaskManagement.API.genruntimeconfig.cache
 C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API\obj\Debug\net8.0\ref\TaskManagement.API.dll
+C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API\obj\Debug\net8.0\TaskManagement.API.sourcelink.json
+C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API\bin\Debug\net8.0\Serilog.Sinks.MSSqlServer.dll
+C:\Users\syedb\Documents\TaskManagementSystem\TaskManagement.API\bin\Debug\net8.0\Serilog.Sinks.PeriodicBatching.dll

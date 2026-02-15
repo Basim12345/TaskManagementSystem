@@ -1,7 +1,7 @@
-﻿
+
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { taskService, initializeSignalR, stopSignalR, getSignalRConnectionState } from '../../services/api';
+import { taskService, initializeSignalR, getSignalRConnectionState } from '../../services/api';
 import Navbar from '../Layout/Navbar';
 import './Tasks.css';
 
@@ -43,7 +43,6 @@ const TaskList = () => {
         }, 1000);
 
         return () => {
-            stopSignalR();
             clearInterval(statusInterval);
         };
     }, []);

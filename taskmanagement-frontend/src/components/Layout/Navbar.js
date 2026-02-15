@@ -1,9 +1,7 @@
-﻿
-
-
-
 import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { stopSignalR } from '../../services/api';
+import NotificationIcon from '../Notifications/NotificationIcon';
 import './Navbar.css';
 
 const Navbar = () => {
@@ -11,6 +9,7 @@ const Navbar = () => {
     const user = JSON.parse(localStorage.getItem('user') || '{}');
 
     const handleLogout = () => {
+        stopSignalR();
         localStorage.removeItem('token');
         localStorage.removeItem('user');
         navigate('/login');
@@ -25,7 +24,13 @@ const Navbar = () => {
                 <ul className="navbar-menu">
                     <li><Link to="/dashboard">Dashboard</Link></li>
                     <li><Link to="/tasks">Tasks</Link></li>
+                    {user.Roles?.includes('Admin') && (
+                        <li><Link to="/admin/analytics">Analytics</Link></li>
+                    )}
                     <li><Link to="/profile">Profile</Link></li>
+                    <li className="navbar-notification-li">
+                        <NotificationIcon />
+                    </li>
                     <li>
                         <span className="user-name">
                             {user.FirstName} {user.LastName}

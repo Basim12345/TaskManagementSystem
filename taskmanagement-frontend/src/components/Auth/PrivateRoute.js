@@ -1,18 +1,10 @@
 import React from 'react';
-import { Navigate } from 'react-router-dom';
+import { Navigate, Outlet } from 'react-router-dom';
 
-const PrivateRoute = ({ children }) => {
+const PrivateRoute = () => {
     const token = localStorage.getItem('token');
-
-    console.log('PrivateRoute check - Token exists:', !!token);
-
-    if (!token) {
-        console.log('No token found - redirecting to login');
-        return <Navigate to="/login" replace />;
-    }
-
-    console.log('Token found - allowing access');
-    return children;
+    if (!token) return <Navigate to="/login" replace />;
+    return <Outlet />;
 };
 
 export default PrivateRoute;

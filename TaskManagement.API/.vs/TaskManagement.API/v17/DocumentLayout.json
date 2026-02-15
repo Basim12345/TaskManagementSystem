@@ -3,43 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe||{177559E0-D141-11D0-92DF-00A0C9138C45}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\taskmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:taskmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\dtos\\taskstatisticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\dtos\\taskstatisticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,8 +23,28 @@
       "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\dtos\\taskstatisticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\dtos\\taskstatisticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -82,16 +75,23 @@
       "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|c:\\users\\syedb\\documents\\taskmanagementsystem\\taskmanagement.api\\taskmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D90EFB2-AF86-1FD9-4438-7D87DA8C7BED}|TaskManagement.API.csproj|solutionrelative:taskmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -101,22 +101,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "testhost.exe",
-              "DocumentMoniker": "C:\\Users\\syedb\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe",
-              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe",
-              "ToolTip": "C:\\Users\\syedb\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe",
-              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000165|",
-              "WhenOpened": "2026-02-06T11:02:39.889Z"
+              "DocumentIndex": 10,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T18:18:27.284Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\TaskDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\TaskDto.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\TaskDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:12:07.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskStatisticsDto.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\TaskStatisticsDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\TaskStatisticsDto.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\TaskStatisticsDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\TaskStatisticsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:13:43.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
@@ -124,11 +152,12 @@
               "RelativeToolTip": "Models\\ApplicationUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:16:00.407Z"
+              "WhenOpened": "2026-01-12T18:16:00.407Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "TaskItem.cs",
               "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\TaskItem.cs",
               "RelativeDocumentMoniker": "Models\\TaskItem.cs",
@@ -136,24 +165,25 @@
               "RelativeToolTip": "Models\\TaskItem.cs",
               "ViewState": "AgIAACQAAAAAAAAAAAAiwC4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:17:26.539Z"
+              "WhenOpened": "2026-01-12T18:17:26.539Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "AuthService.cs",
               "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "Services\\AuthService.cs",
               "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Services\\AuthService.cs",
               "RelativeToolTip": "Services\\AuthService.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAQwIAAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAAIAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-13T12:17:00.553Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 4,
               "Title": "IAuthService.cs",
               "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Services\\IAuthService.cs",
               "RelativeDocumentMoniker": "Services\\IAuthService.cs",
@@ -161,29 +191,31 @@
               "RelativeToolTip": "Services\\IAuthService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:16:16.952Z"
+              "WhenOpened": "2026-01-13T12:16:16.952Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
               "Title": "ITaskService.cs",
               "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Services\\ITaskService.cs",
               "RelativeDocumentMoniker": "Services\\ITaskService.cs",
               "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Services\\ITaskService.cs",
               "RelativeToolTip": "Services\\ITaskService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:17:40.545Z"
+              "WhenOpened": "2026-01-13T12:17:40.545Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "TaskService.cs",
               "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Services\\TaskService.cs",
               "RelativeDocumentMoniker": "Services\\TaskService.cs",
               "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Services\\TaskService.cs",
               "RelativeToolTip": "Services\\TaskService.cs",
-              "ViewState": "AgIAAA0CAAAAAAAAAAAIwCACAABAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-13T12:18:32.113Z",
               "EditorCaption": ""
@@ -191,19 +223,162 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-12T18:13:34.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Program.cs*",
-              "RelativeToolTip": "Program.cs*",
-              "ViewState": "AgIAAIQAAAAAAAAAAAAiwJMAAAASAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAAAOgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-12T18:12:58.855Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:10:44.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\CreateTaskDto.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\CreateTaskDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:13:10.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:11:28.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T18:12:35.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskHub.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Hubs\\TaskHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\TaskHub.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Hubs\\TaskHub.cs",
+              "RelativeToolTip": "Hubs\\TaskHub.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T18:14:59.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:15:33.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:14:47.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwDYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T15:19:44.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAmwNcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T15:18:10.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:11:23.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
               "Title": "TaskManagement.API.csproj",
               "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\TaskManagement.API.csproj",
               "RelativeDocumentMoniker": "TaskManagement.API.csproj",
@@ -215,171 +390,14 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\UserController.cs",
-              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\UserController.cs",
-              "RelativeToolTip": "Controllers\\UserController.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAcwDYAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T15:19:44.314Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "Controllers\\AuthController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwDEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T13:11:23.997Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "TaskStatisticsDto.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\TaskStatisticsDto.cs",
-              "RelativeDocumentMoniker": "Models\\DTOs\\TaskStatisticsDto.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\TaskStatisticsDto.cs",
-              "RelativeToolTip": "Models\\DTOs\\TaskStatisticsDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:13:43.788Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "TaskDto.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\TaskDto.cs",
-              "RelativeDocumentMoniker": "Models\\DTOs\\TaskDto.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\TaskDto.cs",
-              "RelativeToolTip": "Models\\DTOs\\TaskDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:12:07.059Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\LoginDto.cs",
-              "RelativeDocumentMoniker": "Models\\DTOs\\LoginDto.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\LoginDto.cs",
-              "RelativeToolTip": "Models\\DTOs\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:10:44.375Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CreateTaskDto.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\CreateTaskDto.cs",
-              "RelativeDocumentMoniker": "Models\\DTOs\\CreateTaskDto.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\CreateTaskDto.cs",
-              "RelativeToolTip": "Models\\DTOs\\CreateTaskDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:13:10.486Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "AuthResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\AuthResponseDto.cs",
-              "RelativeDocumentMoniker": "Models\\DTOs\\AuthResponseDto.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\AuthResponseDto.cs",
-              "RelativeToolTip": "Models\\DTOs\\AuthResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:11:28.066Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ExceptionHandlingMiddleware.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
-              "RelativeDocumentMoniker": "Middleware\\ExceptionHandlingMiddleware.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
-              "RelativeToolTip": "Middleware\\ExceptionHandlingMiddleware.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAAwC0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:12:35.525Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "TaskHub.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Hubs\\TaskHub.cs",
-              "RelativeDocumentMoniker": "Hubs\\TaskHub.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Hubs\\TaskHub.cs",
-              "RelativeToolTip": "Hubs\\TaskHub.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAqwDIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:14:59.739Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "DbInitializer.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Data\\DbInitializer.cs",
-              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Data\\DbInitializer.cs",
-              "RelativeToolTip": "Data\\DbInitializer.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAiwEQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:15:33.245Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-13T12:14:47.156Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "TasksController.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\TasksController.cs",
-              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Controllers\\TasksController.cs",
-              "RelativeToolTip": "Controllers\\TasksController.cs",
-              "ViewState": "AgIAAKoAAAAAAAAAAAAiwMQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-14T15:18:10.953Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 21,
-              "Title": "RegisterDto.cs",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\RegisterDto.cs",
-              "RelativeDocumentMoniker": "Models\\DTOs\\RegisterDto.cs",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\Models\\DTOs\\RegisterDto.cs",
-              "RelativeToolTip": "Models\\DTOs\\RegisterDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T18:18:27.284Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\syedb\\Documents\\TaskManagementSystem\\TaskManagement.API\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-12T18:13:34.386Z"
+              "Title": "testhost.exe",
+              "DocumentMoniker": "C:\\Users\\syedb\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe",
+              "ToolTip": "C:\\Users\\syedb\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\build\\netcoreapp3.1\\x64\\testhost.exe",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000165|",
+              "WhenOpened": "2026-02-06T11:02:39.889Z"
             },
             {
               "$type": "Bookmark",
