@@ -1,55 +1,74 @@
-# ===============================
-# Task Management System - Git ignore
-# ===============================
-
-# ----- .NET / C# Backend -----
-TaskManagement.API/bin/
-TaskManagement.API/obj/
-TaskManagement.API/logs/
-TaskManagement.API/.vs/
-TaskManagement.API/*.user
-TaskManagement.API/*.suo
-TaskManagement.API/.vscode/
+# ============
+# .NET / C#
+# ============
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]ogs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
 *.dll
 *.pdb
-*.cache
-[Dd]ebug/
-[Rr]elease/
-*.log
-appsettings.Development.json
-appsettings.*.local.json
+*.exe
+project.lock.json
+TestResults/
+[Cc]overage/
+coverage*.json
+coverage*.xml
 
-# ----- Node / React Frontend -----
-taskmanagement-frontend/node_modules/
-taskmanagement-frontend/build/
-taskmanagement-frontend/coverage/
-taskmanagement-frontend/.pnp
-taskmanagement-frontend/.pnp.js
-taskmanagement-frontend/npm-debug.log*
-taskmanagement-frontend/yarn-debug.log*
-taskmanagement-frontend/yarn-error.log*
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.DotSettings.user
+artifacts/
+
+# Publish output
+publish/
+
+# ============
+# Node / React
+# ============
+node_modules/
+build/
+dist/
+coverage/
+.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# Frontend env files — keep .env.example tracked, ignore real/local ones
 taskmanagement-frontend/.env.local
 taskmanagement-frontend/.env.development.local
 taskmanagement-frontend/.env.test.local
 taskmanagement-frontend/.env.production.local
 
-# ----- IDE / OS -----
-.vs/
-.vscode/
-.idea/
-*.swp
-*.swo
+# ============
+# Environment & secrets
+# ============
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+*.pem
+*.key
+
+# ============
+# OS files
+# ============
 .DS_Store
 Thumbs.db
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
+desktop.ini
 
-# ----- SonarQube (optional - keep config, ignore local output) -----
-# *.sonar/
-
-# ----- Misc -----
+# ============
+# Misc
+# ============
 *.bak
 *.tmp
-.env
+*.log

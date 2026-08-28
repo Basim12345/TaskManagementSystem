@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { taskService, initializeSignalR, addSignalRListener, removeSignalRListener } from '../../services/api';
 import { useNotifications } from '../../context/NotificationContext';
 

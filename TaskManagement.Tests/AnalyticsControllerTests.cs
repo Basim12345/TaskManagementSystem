@@ -54,24 +54,39 @@ public class AnalyticsControllerTests
     public async Task GetTaskTrend_ReturnsOk_WithTaskTrendList()
     {
         var data = new List<TaskTrendDto> { new() { Date = "2025-01-01", CreatedCount = 2, CompletedCount = 1 } };
-        _analyticsServiceMock.Setup(s => s.GetTaskTrendAsync(30)).ReturnsAsync(data);
+        var from = new DateTime(2026, 8, 23);
+        var to = new DateTime(2026, 9, 23);
+        _analyticsServiceMock.Setup(s => s.GetTaskTrendAsync(from, to)).ReturnsAsync(data);
 
-        var result = await _controller.GetTaskTrend(days: 30);
+        var result = await _controller.GetTaskTrend(from, to);
 
         var ok = Assert.IsType<OkObjectResult>(result);
         Assert.Same(data, ok.Value);
-        _analyticsServiceMock.Verify(s => s.GetTaskTrendAsync(30), Times.Once);
+        _analyticsServiceMock.Verify(s => s.GetTaskTrendAsync(from, to), Times.Once);
     }
 
     [Fact]
-    public async Task GetTaskTrend_WhenDaysOutOfRange_DefaultsTo30()
+    public async Task GetTaskTrend_WhenDateRangeIsInvalid_ReturnsBadRequest()
     {
-        var data = new List<TaskTrendDto>();
-        _analyticsServiceMock.Setup(s => s.GetTaskTrendAsync(30)).ReturnsAsync(data);
+        var result = await _controller.GetTaskTrend(new DateTime(2026, 9, 23), new DateTime(2026, 8, 23));
 
-        var result = await _controller.GetTaskTrend(days: -5);
+        Assert.IsType<BadRequestObjectResult>(result);
+        _analyticsServiceMock.Verify(s => s.GetTaskTrendAsync(It.IsAny<DateTime>(), It.IsAny<DateTime>()), Times.Never);
+    }
+
+    [Fact]
+    public async Task GetCharts_ReturnsOk_WithChartsDto()
+    {
+        var data = new AnalyticsChartsDto
+        {
+            CategoryCounts = new List<ChartCountDto> { new() { Name = "Work", Count = 2 } }
+        };
+        _analyticsServiceMock.Setup(s => s.GetChartsAsync()).ReturnsAsync(data);
+
+        var result = await _controller.GetCharts();
 
         var ok = Assert.IsType<OkObjectResult>(result);
-        _analyticsServiceMock.Verify(s => s.GetTaskTrendAsync(30), Times.Once);
+        Assert.Same(data, ok.Value);
+        _analyticsServiceMock.Verify(s => s.GetChartsAsync(), Times.Once);
     }
 }

@@ -13,16 +13,6 @@ const TYPE_ICONS = {
     info: 'ℹ️'
 };
 
-const TYPE_LABELS = {
-    task_created: 'New task',
-    task_updated: 'Task updated',
-    task_deleted: 'Task removed',
-    deadline_today: 'Due today',
-    deadline_soon: 'Due soon',
-    task_assigned: 'Assigned to you',
-    info: 'Info'
-};
-
 const NotificationIcon = () => {
     const { notifications, unreadCount, markAsRead, markAllAsRead, clearAll } = useNotifications();
     const [open, setOpen] = useState(false);

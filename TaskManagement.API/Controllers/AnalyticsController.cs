@@ -33,10 +33,21 @@ namespace TaskManagement.API.Controllers
         }
 
         [HttpGet("task-trend")]
-        public async Task<IActionResult> GetTaskTrend([FromQuery] int days = 30)
+        public async Task<IActionResult> GetTaskTrend([FromQuery] DateTime? from, [FromQuery] DateTime? to)
         {
-            if (days <= 0 || days > 365) days = 30;
-            var data = await _analyticsService.GetTaskTrendAsync(days);
+            if (!from.HasValue || !to.HasValue || from.Value.Date > to.Value.Date || (to.Value.Date - from.Value.Date).TotalDays > 365)
+            {
+                return BadRequest("Invalid date range.");
+            }
+
+            var data = await _analyticsService.GetTaskTrendAsync(from.Value.Date, to.Value.Date);
+            return Ok(data);
+        }
+
+        [HttpGet("charts")]
+        public async Task<IActionResult> GetCharts()
+        {
+            var data = await _analyticsService.GetChartsAsync();
             return Ok(data);
         }
     }

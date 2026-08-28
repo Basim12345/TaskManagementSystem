@@ -1,0 +1,14 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: taskmanagement-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "${MSSQL_SA_PASSWORD:-TaskManagement_Dev_2026!}"
+    ports:
+      - "1433:1433"
+    volumes:
+      - taskmanagement_sql_data:/var/opt/mssql
+
+volumes:
+  taskmanagement_sql_data:

@@ -84,41 +84,85 @@ public class AnalyticsServiceTests
     }
 
     [Fact]
-    public async Task GetTaskTrendAsync_ReturnsTrendForLastDays()
+    public async Task GetTaskTrendAsync_ReturnsTrendForDateRange()
     {
         var context = GetInMemoryDbContext();
         var user = new ApplicationUser { Id = "u1", UserName = "u@t.com", Email = "u@t.com", FirstName = "U", LastName = "1" };
         context.Users.Add(user);
-        var today = DateTime.UtcNow.Date;
+        var startDate = new DateTime(2026, 8, 23);
         context.Tasks.Add(new TaskItem
         {
             Title = "T1",
             Status = TaskManagement.API.Models.TaskStatus.Completed,
             AssignedToUserId = "u1",
             AssignedToUser = user,
-            CreatedAt = today.AddDays(-2),
-            UpdatedAt = today
+            CreatedAt = startDate.AddDays(2),
+            UpdatedAt = startDate.AddDays(3)
         });
         await context.SaveChangesAsync();
 
         var logger = Mock.Of<ILogger<AnalyticsService>>();
         var service = new AnalyticsService(context, logger);
 
-        var result = await service.GetTaskTrendAsync(7);
+        var result = await service.GetTaskTrendAsync(startDate, new DateTime(2026, 9, 23));
 
-        Assert.NotEmpty(result);
+        Assert.Equal(32, result.Count);
         Assert.Contains(result, r => r.CreatedCount > 0 || r.CompletedCount > 0);
     }
 
     [Fact]
-    public async Task GetTaskTrendAsync_WhenDaysOutOfRange_DefaultsTo30()
+    public async Task GetTaskTrendAsync_ReturnsInclusiveDateRange()
     {
         var context = GetInMemoryDbContext();
         var logger = Mock.Of<ILogger<AnalyticsService>>();
         var service = new AnalyticsService(context, logger);
 
-        var result = await service.GetTaskTrendAsync(-1);
+        var result = await service.GetTaskTrendAsync(new DateTime(2026, 8, 23), new DateTime(2026, 9, 23));
 
-        Assert.Equal(31, result.Count);
+        Assert.Equal(32, result.Count);
+    }
+
+    [Fact]
+    public async Task GetChartsAsync_BuildsCategoryHistogramScatterAndHeatmap()
+    {
+        var context = GetInMemoryDbContext();
+        var user = new ApplicationUser { Id = "u1", UserName = "u@t.com", Email = "u@t.com", FirstName = "U", LastName = "1" };
+        context.Users.Add(user);
+        var today = DateTime.UtcNow.Date;
+        context.Tasks.AddRange(
+            new TaskItem
+            {
+                Title = "Alpha",
+                Category = "Work",
+                Status = TaskManagement.API.Models.TaskStatus.Pending,
+                Priority = TaskManagement.API.Models.TaskPriority.High,
+                AssignedToUserId = "u1",
+                AssignedToUser = user,
+                CreatedAt = today.AddDays(-5)
+            },
+            new TaskItem
+            {
+                Title = "Beta",
+                Category = "Work",
+                Status = TaskManagement.API.Models.TaskStatus.Completed,
+                Priority = TaskManagement.API.Models.TaskPriority.Low,
+                AssignedToUserId = "u1",
+                AssignedToUser = user,
+                CreatedAt = today.AddDays(-1),
+                UpdatedAt = today
+            }
+        );
+        await context.SaveChangesAsync();
+
+        var logger = Mock.Of<ILogger<AnalyticsService>>();
+        var service = new AnalyticsService(context, logger);
+
+        var result = await service.GetChartsAsync();
+
+        Assert.Contains(result.CategoryCounts, c => c.Name == "Work" && c.Count == 2);
+        Assert.Equal(6, result.AgeHistogram.Count);
+        Assert.Equal(2, result.ScatterPoints.Count);
+        Assert.Contains(result.Heatmap.Cells, c => c.Row == "Work" && c.Column == "Pending" && c.Value == 1);
+        Assert.Contains(result.Heatmap.Cells, c => c.Row == "Work" && c.Column == "Completed" && c.Value == 1);
     }
 }

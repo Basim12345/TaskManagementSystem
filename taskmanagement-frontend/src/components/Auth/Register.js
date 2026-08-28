@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { authService } from '../../services/api';
+import ThemeToggle from '../Layout/ThemeToggle';
 import './Auth.css';
 
 const Register = () => {
@@ -42,6 +43,7 @@ const Register = () => {
 
     return (
         <div className="auth-container">
+            <ThemeToggle floating />
             <div className="auth-card">
                 <h2>Create Account</h2>
                 <form onSubmit={handleSubmit}>

@@ -92,3 +92,11 @@
 .auth-card .error {
   margin-bottom: 16px;
 }
+
+[data-theme="dark"] .auth-card {
+  background: var(--bg-card);
+}
+
+[data-theme="dark"] .demo-credentials {
+  background: var(--bg-muted);
+}

@@ -7,11 +7,13 @@ namespace TaskManagement.Tests;
 /// In-memory user store for unit testing AuthService with real UserManager.
 /// Implements IUserStore, IUserEmailStore, IUserRoleStore, and IUserPasswordStore.
 /// </summary>
-public sealed class InMemoryUserStore : IUserStore<ApplicationUser>, IUserEmailStore<ApplicationUser>, IUserRoleStore<ApplicationUser>, IUserPasswordStore<ApplicationUser>
+public sealed class InMemoryUserStore : IUserStore<ApplicationUser>, IUserEmailStore<ApplicationUser>, IUserRoleStore<ApplicationUser>, IUserPasswordStore<ApplicationUser>, IQueryableUserStore<ApplicationUser>
 {
     private readonly List<ApplicationUser> _users = new();
     private readonly Dictionary<string, List<string>> _userRoles = new();
     private int _idCounter = 1;
+
+    public IQueryable<ApplicationUser> Users => _users.AsQueryable();
 
     public Task<IdentityResult> CreateAsync(ApplicationUser user, CancellationToken cancellationToken = default)
     {

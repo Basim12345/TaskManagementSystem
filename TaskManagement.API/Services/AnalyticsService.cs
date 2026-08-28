@@ -53,24 +53,23 @@ namespace TaskManagement.API.Services
             return result.OrderByDescending(r => r.TotalTasks).ToList();
         }
 
-        public async Task<List<TaskTrendDto>> GetTaskTrendAsync(int lastDays)
+        public async Task<List<TaskTrendDto>> GetTaskTrendAsync(DateTime fromDate, DateTime toDate)
         {
-            if (lastDays <= 0 || lastDays > 365) lastDays = 30;
-
-            var startDate = DateTime.UtcNow.Date.AddDays(-lastDays);
-            var dates = Enumerable.Range(0, lastDays + 1)
+            var startDate = fromDate.Date;
+            var endDateExclusive = toDate.Date.AddDays(1);
+            var dates = Enumerable.Range(0, (toDate.Date - startDate).Days + 1)
                 .Select(i => startDate.AddDays(i))
                 .Select(d => d.ToString("yyyy-MM-dd"))
                 .ToList();
 
             var createdByDay = await _context.Tasks
-                .Where(t => t.CreatedAt >= startDate)
+                .Where(t => t.CreatedAt >= startDate && t.CreatedAt < endDateExclusive)
                 .GroupBy(t => t.CreatedAt.Date)
                 .Select(g => new { Date = g.Key.ToString("yyyy-MM-dd"), Count = g.Count() })
                 .ToListAsync();
 
             var completedByDay = await _context.Tasks
-                .Where(t => t.Status == Models.TaskStatus.Completed && t.UpdatedAt != null && t.UpdatedAt.Value >= startDate)
+                .Where(t => t.Status == Models.TaskStatus.Completed && t.UpdatedAt != null && t.UpdatedAt.Value >= startDate && t.UpdatedAt.Value < endDateExclusive)
                 .GroupBy(t => t.UpdatedAt!.Value.Date)
                 .Select(g => new { Date = g.Key.ToString("yyyy-MM-dd"), Count = g.Count() })
                 .ToListAsync();
@@ -111,6 +110,94 @@ namespace TaskManagement.API.Services
                 LowPriorityCount = byPriority.FirstOrDefault(x => x.Priority == Models.TaskPriority.Low)?.Count ?? 0,
                 MediumPriorityCount = byPriority.FirstOrDefault(x => x.Priority == Models.TaskPriority.Medium)?.Count ?? 0,
                 HighPriorityCount = byPriority.FirstOrDefault(x => x.Priority == Models.TaskPriority.High)?.Count ?? 0
+            };
+        }
+
+        public async Task<AnalyticsChartsDto> GetChartsAsync()
+        {
+            var tasks = await _context.Tasks.AsNoTracking().ToListAsync();
+            var today = DateTime.UtcNow.Date;
+
+            var categoryCounts = tasks
+                .GroupBy(t => string.IsNullOrWhiteSpace(t.Category) ? "Uncategorized" : t.Category.Trim())
+                .Select(g => new ChartCountDto { Name = g.Key, Count = g.Count() })
+                .OrderByDescending(x => x.Count)
+                .ToList();
+
+            var ageDays = tasks.Select(t =>
+            {
+                var endDate = t.Status == Models.TaskStatus.Completed && t.UpdatedAt.HasValue
+                    ? t.UpdatedAt.Value.Date
+                    : today;
+                return Math.Max(0, (endDate - t.CreatedAt.Date).Days);
+            }).ToList();
+
+            var histogramDefinitions = new (string Label, int Min, int Max)[]
+            {
+                ("0–1 days", 0, 1),
+                ("2–3 days", 2, 3),
+                ("4–7 days", 4, 7),
+                ("8–14 days", 8, 14),
+                ("15–30 days", 15, 30),
+                ("31+ days", 31, int.MaxValue)
+            };
+
+            var ageHistogram = histogramDefinitions
+                .Select(b => new HistogramBucketDto
+                {
+                    Bucket = b.Label,
+                    Count = ageDays.Count(d => d >= b.Min && d <= b.Max)
+                })
+                .ToList();
+
+            var scatterPoints = tasks
+                .Select(t =>
+                {
+                    var endDate = t.Status == Models.TaskStatus.Completed && t.UpdatedAt.HasValue
+                        ? t.UpdatedAt.Value.Date
+                        : today;
+                    return new ScatterPointDto
+                    {
+                        AgeDays = Math.Max(0, (endDate - t.CreatedAt.Date).Days),
+                        PriorityValue = (int)t.Priority + 1,
+                        Priority = t.Priority.ToString(),
+                        Title = t.Title,
+                        Status = t.Status.ToString()
+                    };
+                })
+                .ToList();
+
+            var statusColumns = new[] { "Pending", "InProgress", "Completed" };
+            var heatmapRows = categoryCounts.Select(c => c.Name).ToList();
+            if (heatmapRows.Count == 0)
+            {
+                heatmapRows.Add("Uncategorized");
+            }
+
+            var heatmapCells = new List<HeatmapCellDto>();
+            foreach (var row in heatmapRows)
+            {
+                foreach (var column in statusColumns)
+                {
+                    var status = Enum.Parse<Models.TaskStatus>(column);
+                    var value = tasks.Count(t =>
+                        (string.IsNullOrWhiteSpace(t.Category) ? "Uncategorized" : t.Category.Trim()) == row
+                        && t.Status == status);
+                    heatmapCells.Add(new HeatmapCellDto { Row = row, Column = column, Value = value });
+                }
+            }
+
+            return new AnalyticsChartsDto
+            {
+                CategoryCounts = categoryCounts,
+                AgeHistogram = ageHistogram,
+                ScatterPoints = scatterPoints,
+                Heatmap = new HeatmapDto
+                {
+                    Rows = heatmapRows,
+                    Columns = statusColumns.ToList(),
+                    Cells = heatmapCells
+                }
             };
         }
     }

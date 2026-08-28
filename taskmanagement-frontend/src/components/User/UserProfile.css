@@ -68,7 +68,7 @@
 
 .user-id {
   font-family: monospace;
-  background: #f1f5f9;
+  background: var(--bg-muted);
   padding: 6px 12px;
   border-radius: 8px;
   font-size: 13px;

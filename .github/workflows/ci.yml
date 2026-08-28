@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  backend:
+    name: Backend — build & test (.NET 8)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore
+        run: dotnet restore TaskManagementSystem.sln
+
+      - name: Build
+        run: dotnet build TaskManagementSystem.sln --no-restore --configuration Release
+
+      - name: Test
+        run: dotnet test TaskManagement.Tests/TaskManagement.Tests.csproj --no-build --configuration Release --logger "trx"
+
+  frontend:
+    name: Frontend — install & test (Node 20)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: taskmanagement-frontend
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: taskmanagement-frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Test
+        run: npm test -- --watchAll=false
+
+      - name: Build
+        run: npm run build

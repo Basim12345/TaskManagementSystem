@@ -180,6 +180,7 @@ builder.Services.AddSignalR();
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<ITaskService, TaskService>();
 builder.Services.AddScoped<IAnalyticsService, AnalyticsService>();
+builder.Services.AddScoped<IUserAdminService, UserAdminService>();
 builder.Services.AddMemoryCache();
 builder.Services.AddResponseCompression();
 

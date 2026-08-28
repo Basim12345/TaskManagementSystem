@@ -1,0 +1,17 @@
+{
+  "name": "task-management-system",
+  "private": true,
+  "description": "Root scripts — backend is C# (TaskManagement.API); frontend is React (taskmanagement-frontend).",
+  "scripts": {
+    "setup": "npm install && npm install --prefix taskmanagement-frontend",
+    "start": "concurrently -k -n frontend,backend -c green,blue \"npm run start:frontend\" \"npm run start:backend\"",
+    "start:frontend": "node scripts/free-port.js 3000 && npm --prefix taskmanagement-frontend run start",
+    "start:backend": "node scripts/start-backend-delayed.js",
+    "start:backend:now": "dotnet run --project TaskManagement.API/TaskManagement.API.csproj --launch-profile http",
+    "install:frontend": "npm install --prefix taskmanagement-frontend",
+    "build:frontend": "npm run build --prefix taskmanagement-frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

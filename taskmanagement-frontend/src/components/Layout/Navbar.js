@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { stopSignalR } from '../../services/api';
 import NotificationIcon from '../Notifications/NotificationIcon';
+import ThemeToggle from './ThemeToggle';
 import './Navbar.css';
 
 const Navbar = () => {
@@ -27,7 +28,13 @@ const Navbar = () => {
                     {user.Roles?.includes('Admin') && (
                         <li><Link to="/admin/analytics">Analytics</Link></li>
                     )}
+                    {user.Roles?.includes('Admin') && (
+                        <li><Link to="/admin/users">Users</Link></li>
+                    )}
                     <li><Link to="/profile">Profile</Link></li>
+                    <li className="navbar-notification-li">
+                        <ThemeToggle />
+                    </li>
                     <li className="navbar-notification-li">
                         <NotificationIcon />
                     </li>

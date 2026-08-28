@@ -1,5 +1,5 @@
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { taskService, initializeSignalR, getSignalRConnectionState } from '../../services/api';
 import Navbar from '../Layout/Navbar';
@@ -19,7 +19,7 @@ const TaskList = () => {
         fetchTasks();
 
         // Initialize SignalR with real-time updates
-        const connection = initializeSignalR(
+        initializeSignalR(
             (task) => {
                 console.log('✓ Real-time: Task created', task);
                 setTasks(prev => [task, ...prev]);
@@ -47,10 +47,6 @@ const TaskList = () => {
         };
     }, []);
 
-    useEffect(() => {
-        applyFilters();
-    }, [tasks, statusFilter, priorityFilter, searchTerm]);
-
     const fetchTasks = async () => {
         try {
             const response = await taskService.getTasks();
@@ -62,7 +58,7 @@ const TaskList = () => {
         }
     };
 
-    const applyFilters = () => {
+    const applyFilters = useCallback(() => {
         let filtered = tasks;
 
         if (statusFilter !== 'All') {
@@ -83,7 +79,11 @@ const TaskList = () => {
         }
 
         setFilteredTasks(filtered);
-    };
+    }, [tasks, statusFilter, priorityFilter, searchTerm]);
+
+    useEffect(() => {
+        applyFilters();
+    }, [applyFilters]);
 
     const showNotification = (message, type) => {
         // Simple notification - you can enhance this

@@ -1,6 +1,6 @@
-﻿
 
-import React, { useState, useEffect } from 'react';
+
+import React, { useState, useEffect, useCallback } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { taskService, userService } from '../../services/api';
 import Navbar from '../Layout/Navbar';
@@ -26,25 +26,16 @@ const NewTask = () => {
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState('');
 
-    useEffect(() => {
-        if (isAdmin) {
-            fetchUsers();
-        }
-        if (isEdit) {
-            fetchTask();
-        }
-    }, [id, isEdit, isAdmin]);
-
-    const fetchUsers = async () => {
+    const fetchUsers = useCallback(async () => {
         try {
             const response = await userService.getAllUsers();
             setUsers(response.data);
         } catch (error) {
             console.error('Error fetching users:', error);
         }
-    };
+    }, []);
 
-    const fetchTask = async () => {
+    const fetchTask = useCallback(async () => {
         try {
             const response = await taskService.getTask(id);
             const task = response.data;
@@ -62,7 +53,16 @@ const NewTask = () => {
             alert('Task not found');
             navigate('/tasks');
         }
-    };
+    }, [id, navigate]);
+
+    useEffect(() => {
+        if (isAdmin) {
+            fetchUsers();
+        }
+        if (isEdit) {
+            fetchTask();
+        }
+    }, [fetchTask, fetchUsers, isAdmin, isEdit]);
 
     const handleChange = (e) => {
         setFormData({

@@ -1,6 +1,6 @@
-﻿
 
-import React, { useState, useEffect } from 'react';
+
+import React, { useState, useEffect, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { taskService } from '../../services/api';
 import Navbar from '../Layout/Navbar';
@@ -12,11 +12,7 @@ const TaskDetail = () => {
     const [loading, setLoading] = useState(true);
     const navigate = useNavigate();
 
-    useEffect(() => {
-        fetchTask();
-    }, [id]);
-
-    const fetchTask = async () => {
+    const fetchTask = useCallback(async () => {
         try {
             const response = await taskService.getTask(id);
             setTask(response.data);
@@ -27,7 +23,11 @@ const TaskDetail = () => {
         } finally {
             setLoading(false);
         }
-    };
+    }, [id, navigate]);
+
+    useEffect(() => {
+        fetchTask();
+    }, [fetchTask]);
 
     const handleDelete = async () => {
         if (window.confirm('Are you sure you want to delete this task?')) {

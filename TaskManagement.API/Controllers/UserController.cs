@@ -1,9 +1,9 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 using System.Security.Claims;
 using TaskManagement.API.Models;
+using TaskManagement.API.Services;
 
 namespace TaskManagement.API.Controllers
 {
@@ -13,11 +13,16 @@ namespace TaskManagement.API.Controllers
     public class UserController : ControllerBase
     {
         private readonly UserManager<ApplicationUser> _userManager;
+        private readonly IUserAdminService _userAdminService;
         private readonly ILogger<UserController> _logger;
 
-        public UserController(UserManager<ApplicationUser> userManager, ILogger<UserController> logger)
+        public UserController(
+            UserManager<ApplicationUser> userManager,
+            IUserAdminService userAdminService,
+            ILogger<UserController> logger)
         {
             _userManager = userManager;
+            _userAdminService = userAdminService;
             _logger = logger;
         }
 
@@ -48,17 +53,7 @@ namespace TaskManagement.API.Controllers
         {
             try
             {
-                var users = await _userManager.Users
-                    .Select(u => new
-                    {
-                        id = u.Id,
-                        email = u.Email,
-                        firstName = u.FirstName,
-                        lastName = u.LastName,
-                        fullName = u.FirstName + " " + u.LastName
-                    })
-                    .ToListAsync();
-
+                var users = await _userAdminService.GetAllUsersAsync();
                 return Ok(users);
             }
             catch (Exception ex)
@@ -66,6 +61,23 @@ namespace TaskManagement.API.Controllers
                 _logger.LogError(ex, "Error getting all users");
                 return BadRequest(new { message = "Failed to retrieve users" });
             }
+        }
+
+        [HttpDelete("{id}")]
+        [Authorize(Roles = "Admin")]
+        public async Task<IActionResult> DeleteUser(string id)
+        {
+            var currentAdminId = User.FindFirstValue(ClaimTypes.NameIdentifier) ?? string.Empty;
+            var result = await _userAdminService.DeleteUserAsync(id, currentAdminId);
+
+            if (!result.Success)
+            {
+                if (result.StatusCode == 404)
+                    return NotFound(new { message = result.Message });
+                return BadRequest(new { message = result.Message });
+            }
+
+            return Ok(new { message = result.Message });
         }
     }
 }
